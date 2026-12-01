@@ -40,10 +40,13 @@
 # debug information files
 *.dwo
 
-Folders
+# Folders
 .vs/*
 .vscode/*
 checkpoint*/**/*.json
 build/*
-src/include/trial/*
+src/include/trial/.data
+src/include/trial/gui
 imgui.ini
+ideas.txt
+models/*

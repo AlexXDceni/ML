@@ -72,7 +72,7 @@ namespace Tasks{
         NeuralNetworkSignalHandler::signalHandler(&nn, saveOnInterrupt);
         nn.load_model(model_name);
         
-        nn.loadData(DIRS::INPUT_FILE, DIRS::TARGET_FILE);
+        nn.loadDataFile(DIRS::INPUT_FILE, DIRS::TARGET_FILE);
         
         const int epochs = 50000;
         const double learning_rate = 0.05;
@@ -87,7 +87,7 @@ namespace Tasks{
     void predict(){
         NeuralNetwork nn = NeuralNetwork( nn.get_params(model_name) );    
         nn.load_model(model_name);
-        nn.loadData(DIRS::INPUT_FILE, DIRS::TARGET_FILE);
+        nn.loadDataFile(DIRS::INPUT_FILE, DIRS::TARGET_FILE);
 
 
         for (int i = 0; i < nn.data.inputs.size(); i++)

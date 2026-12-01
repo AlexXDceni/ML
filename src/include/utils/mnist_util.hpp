@@ -7,6 +7,15 @@
 
 #include "file_convertor.hpp"
 
+namespace DIRS {
+
+    const string MNIST_MODEL_NAME = "mnist_model"; 
+    const string TRAINING_MNIST_INPUTS_FILE = MNIST_DIR + "train-images.idx3-ubyte";
+    const string TRAINING_MNIST_LABELS_FILE = MNIST_DIR + "train-labels.idx1-ubyte";
+    const string MNIST_INPUTS_FILE = MNIST_DIR + "t10k-images.idx3-ubyte";
+    const string MNIST_LABELS_FILE = MNIST_DIR + "t10k-labels.idx1-ubyte";
+}
+
 namespace MNIST {
 
         void addPhotoToTraining(NeuralNetwork& nn, const string &filename, double target){ 

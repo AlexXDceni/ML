@@ -17,7 +17,7 @@ namespace NeuralNetworkSignalHandler {
 
             if (shouldSaveModelOnExit && current_instance != nullptr) 
             {
-                current_instance->save_model("../models/autosave_" + current_instance->meta.model_name + ".json");
+                current_instance->save_model(current_instance->meta.model_name);
             }
 
             exit(signum); 

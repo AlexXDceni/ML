@@ -5,21 +5,7 @@
 
 #include "../neural_network.hpp"
 
-void basic_raylib_window(int width, int height, const std::string& title){
-
-    InitWindow(width, height, title.c_str());
-    SetTargetFPS(60);
-
-    while (!WindowShouldClose()) {
-        BeginDrawing();
-
-            ClearBackground(RAYWHITE);
-            DrawText("Hello, Raylib!", 10, 10, 20, DARKGRAY);
-            
-        EndDrawing();
-    }
-    CloseWindow();
-}
+// void genereate( NeuralNetwork& nn, int RESOLUTION, function_inside_loop, function_ouitside_loop  )
 
 void old_generation(NeuralNetwork& nn, int RESOLUTION){
 

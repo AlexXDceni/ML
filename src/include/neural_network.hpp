@@ -33,12 +33,6 @@ namespace DIRS {
     const string INPUT_FILE = IO_DIR + "inputs.in";
     const string TARGET_FILE = IO_DIR + "targets.in";
 
-    //? MNIST dataset files
-    const string MNIST_MODEL_NAME = "mnist_model"; 
-    const string TRAINING_MNIST_INPUTS_FILE = MNIST_DIR + "train-images.idx3-ubyte";
-    const string TRAINING_MNIST_LABELS_FILE = MNIST_DIR + "train-labels.idx1-ubyte";
-    const string MNIST_INPUTS_FILE = MNIST_DIR + "t10k-images.idx3-ubyte";
-    const string MNIST_LABELS_FILE = MNIST_DIR + "t10k-labels.idx1-ubyte";
 }
 
 double get_random()
@@ -165,11 +159,12 @@ class NeuralNetwork
         void update_timestamp() {
             meta.timestamp = get_time();
         }
-        void load_model(const string &model_name){
+        void load_model(const string &model_name, const string folder_path = ""){
 
             cout << "Loading model from " << model_name << "..." <<endl;
 
-            ifstream file( DIRS::MODELS_DIR + model_name + "/config.json");
+            string path = (folder_path.empty()) ? DIRS::MODELS_DIR + model_name : folder_path + model_name;
+            ifstream file( path + "/config.json");
 
             if (!file.is_open()) {
                 cerr << "Error: Load file not found" << endl;
@@ -260,9 +255,9 @@ class NeuralNetwork
 
             cout << "Neural model loaded successfully!" << endl;
         }
-        void save_model(const string &model_name){
+        void save_model(const string &model_name, const string folder_path = ""){
 
-            string path = DIRS::MODELS_DIR + model_name;
+            string path = (folder_path.empty()) ? DIRS::MODELS_DIR + model_name : folder_path + model_name;
             error_code ec;
 
             filesystem::create_directories(path, ec);
@@ -340,10 +335,11 @@ class NeuralNetwork
             file.close();
             cout << "Model saved successfully!" << endl;
         }
-        tuple<vector<int>, vector<string>,  metadata> get_params(const string &model_name){
+        static tuple<vector<int>, vector<string>,  metadata> get_params(const string &model_name, const string folder_path = ""){
             
-            ifstream file(DIRS::MODELS_DIR + model_name + "/config.json");
-
+            string path = (folder_path.empty()) ? DIRS::MODELS_DIR + model_name : folder_path + model_name;
+            ifstream file(path + "/config.json");
+        
             if (!file.is_open()) {
                 cerr << "Error: Load file not found" << endl;
                 // return {{}, "", {}};
@@ -378,7 +374,25 @@ class NeuralNetwork
 
             return {saved_sizes, activations, meta_data};
         }
-        void loadData(const string &inputFile, const string &targetFile)
+        static metadata create_params(string model_name, vector<int> arhitecture, string version = "1.0beta", string author = "Me"){
+            metadata meta_data;
+            meta_data.model_name = model_name;
+            meta_data.model_version = version;
+            meta_data.author = author;
+            meta_data.creation_timestamp = get_time();
+            meta_data.timestamp = get_time();
+            long long param_count = 0;
+            for (int i = 0; i < arhitecture.size() - 1; i++) {
+                param_count += (arhitecture[i]+1)*arhitecture[i+1]; 
+            }
+            meta_data.param_count = param_count;
+
+            return meta_data;
+        }
+       
+       // Data
+       
+        void loadDataFile(const string &inputFile, const string &targetFile)
         {   
 
             data.inputs.clear();
@@ -441,13 +455,43 @@ class NeuralNetwork
             cout << "Data loaded successfully!" << endl;
 
         }
+        void loadDataVector(vector<vector<double>> &inputVector, vector<vector<double>> &targetVector, bool output_results = 1){   
+
+            data.inputs.clear();
+            data.targets.clear();
+
+            if(output_results)
+                cout << "Loading data into memory ...\n";
+            
+            if (inputVector.empty() || targetVector.empty())
+            {
+                cerr << "Error: Could not load an empty list of data.\n";
+                return;
+            }
+
+            if (inputVector.size() != targetVector.size())
+            {
+                cerr << "Error: Mismatch! Inputs: " << inputVector.size()
+                    << " | Targets: " << targetVector.size() << endl;
+                return;
+            }
+
+            data.inputs = inputVector;
+            data.targets = targetVector;        
+            // data.inputs = move(inputVector);
+            // data.targets = move(targetVector);
+
+            if(output_results)
+                cout << "Data loaded successfully!\n";
+
+        }
 
         // Activation function
 
-        double ACTIVATION(double value, const string &activation_func, double alpha = 1.0)
+        static double ACTIVATION(double value, const string &activation_func, double alpha = 1.0)
         {
             if (activation_func == "none")
-                return value;
+                return value; 
             if (activation_func == "sigmoid")
                 return 1.0 / (1.0 + exp(-value));
             if (activation_func == "relu")
@@ -464,7 +508,7 @@ class NeuralNetwork
             cerr << "Warning: Unknown activation function '" << activation_func << "'. Defaulting to sigmoid." << endl;
             return 1.0 / (1.0 + exp(-value));
         }
-        double GET_DERIVATIVE(double value, const string &activation_func) {
+        static double GET_DERIVATIVE(double value, const string &activation_func) {
 
             if (activation_func == "none")
                 return 1.0;
@@ -674,7 +718,7 @@ class NeuralNetwork
                 }
 
                 if( e != 0 && checkpointInterval > 0 && e % checkpointInterval == 0) {
-                    save_model("../models/checkpoint_epoch_" + to_string(e) + "+" + meta.model_name + ".json");
+                    save_model("checkpoint_epoch_" + to_string(e) + "+" + meta.model_name + ".json");
                 }
 
             }
@@ -682,6 +726,10 @@ class NeuralNetwork
         
         // Predict
         
+        static double normalise(double val, double min, double max)
+        {
+            return (val - min)/(max - min);
+        }
         vector<double> predictWholeNum(const vector<double> &inputValues)
         {
             this->feedForward(inputValues);
@@ -701,6 +749,8 @@ class NeuralNetwork
             return results;
         }
         vector<double> predict(const vector<double> &inputValues)
+
+        
         {
             if(inputValues.size() != input.num_neurons) {
                 cerr << "Error: Input size mismatch!" << endl;
@@ -711,7 +761,7 @@ class NeuralNetwork
 
             for (auto &value : output.values)
             {
-                results.push_back((value > 0.00001) ? value : 0);
+                results.push_back((value > 0.00001 || value < -0.00001 ) ? value : 0);
             }
             return results;
         }
@@ -739,4 +789,4 @@ class NeuralNetwork
             return {result};
         }
 
-};
+}; 
