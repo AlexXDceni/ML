@@ -1,0 +1,10085 @@
+{
+  "special_tokens": {
+    "unk": "<UNK>",
+    "sos": "<SOS>",
+    "eos": "<EOS>"
+  },
+  "vocab": {
+    "<UNK>": 0,
+    "<SOS>": 1,
+    "<EOS>": 2,
+    "T": 3,
+    "h": 4,
+    "e": 5,
+    " ": 6,
+    "q": 7,
+    "u": 8,
+    "i": 9,
+    "c": 10,
+    "k": 11,
+    "b": 12,
+    "r": 13,
+    "o": 14,
+    "w": 15,
+    "n": 16,
+    "f": 17,
+    "x": 18,
+    "j": 19,
+    "m": 20,
+    "p": 21,
+    "s": 22,
+    "v": 23,
+    "t": 24,
+    "l": 25,
+    "a": 26,
+    "z": 27,
+    "y": 28,
+    "d": 29,
+    "g": 30,
+    ".": 31,
+    "S": 32,
+    ",": 33,
+    "P": 34,
+    "J": 35,
+    "1": 36,
+    "2": 37,
+    "3": 38,
+    "4": 39,
+    "5": 40,
+    "6": 41,
+    "7": 42,
+    "8": 43,
+    "9": 44,
+    "0": 45,
+    "O": 46,
+    "!": 47,
+    "\n": 48,
+    "D": 49,
+    "K": 50,
+    "U": 51,
+    "H": 52,
+    "A": 53,
+    "E": 54,
+    "'": 55,
+    ";": 56,
+    "-": 57,
+    "I": 58,
+    "W": 59,
+    "N": 60,
+    "F": 61,
+    "": 1353,
+    "R": 71,
+    "M": 72,
+    ":": 73,
+    "%": 74,
+    "C": 75,
+    "V": 76,
+    "B": 77,
+    "L": 78,
+    "G": 79,
+    "Z": 80,
+    "?": 81,
+    "Y": 90,
+    "ă": 91,
+    "re": 92,
+    "te": 93,
+    "de": 94,
+    "ț": 95,
+    "in": 96,
+    "ri": 97,
+    "ți": 98,
+    "le": 99,
+    "ș": 100,
+    "ul": 101,
+    "ce": 102,
+    "un": 103,
+    "î": 104,
+    "ar": 105,
+    "st": 106,
+    "în": 107,
+    "en": 108,
+    "at": 109,
+    "să": 110,
+    "ca": 111,
+    "cu": 112,
+    "or": 113,
+    "și": 114,
+    "la": 115,
+    "se": 116,
+    "ma": 117,
+    "că": 118,
+    "co": 119,
+    "ie": 120,
+    "â": 121,
+    "ru": 122,
+    "an": 123,
+    "al": 124,
+    "pe": 125,
+    "ti": 126,
+    "ent": 127,
+    "oa": 128,
+    "ste": 129,
+    "ci": 130,
+    "ra": 131,
+    "ră": 132,
+    "ro": 133,
+    "ta": 134,
+    "tă": 135,
+    "me": 136,
+    "ne": 137,
+    "ân": 138,
+    "tre": 139,
+    "mi": 140,
+    "ve": 141,
+    "entru": 142,
+    "li": 143,
+    "du": 144,
+    "mp": 145,
+    "di": 146,
+    "nu": 147,
+    "pentru": 148,
+    "ace": 149,
+    "au": 150,
+    "bu": 151,
+    "este": 152,
+    "mai": 153,
+    "fi": 154,
+    "ine": 155,
+    "si": 156,
+    "fe": 157,
+    "to": 158,
+    "fo": 159,
+    "po": 160,
+    "are": 161,
+    "he": 162,
+    "care": 163,
+    "pro": 164,
+    "lu": 165,
+    "pu": 166,
+    "su": 167,
+    "ați": 168,
+    "zi": 169,
+    "din": 170,
+    "do": 171,
+    "lo": 172,
+    "va": 173,
+    "con": 174,
+    "pre": 175,
+    "ui": 176,
+    "hi": 177,
+    "ni": 178,
+    "rea": 179,
+    "mul": 180,
+    "vi": 181,
+    "tu": 182,
+    "am": 183,
+    "bi": 184,
+    "pă": 185,
+    "ată": 186,
+    "no": 187,
+    "mă": 188,
+    "sc": 189,
+    "unt": 190,
+    "vă": 191,
+    "ac": 192,
+    "ele": 193,
+    "rie": 194,
+    "on": 195,
+    "ând": 196,
+    "ea": 197,
+    "sta": 198,
+    "vo": 199,
+    "trebu": 200,
+    "ai": 201,
+    "lor": 202,
+    "men": 203,
+    "lă": 204,
+    "tate": 205,
+    "ali": 206,
+    "ză": 207,
+    "da": 208,
+    "oast": 209,
+    "gă": 210,
+    "par": 211,
+    "pute": 212,
+    "sunt": 213,
+    "ții": 214,
+    "ur": 215,
+    "ului": 216,
+    "pi": 217,
+    "face": 218,
+    "Nu": 219,
+    "ge": 220,
+    "mo": 221,
+    "the": 222,
+    "une": 223,
+    "oate": 224,
+    "ție": 225,
+    "sau": 226,
+    "tri": 227,
+    "ori": 228,
+    "fost": 229,
+    "ști": 230,
+    "tele": 231,
+    "Î": 232,
+    "chi": 233,
+    "fie": 234,
+    "trebuie": 235,
+    "uri": 236,
+    "so": 237,
+    "ave": 238,
+    "oastră": 239,
+    "pri": 240,
+    "gi": 241,
+    "gra": 242,
+    "inte": 243,
+    "mân": 244,
+    "De": 245,
+    "ate": 246,
+    "câ": 247,
+    "ment": 248,
+    "stă": 249,
+    "tr": 250,
+    "tul": 251,
+    "ani": 252,
+    "min": 253,
+    "ze": 254,
+    "fă": 255,
+    "vor": 256,
+    "as": 257,
+    "av": 258,
+    "arte": 259,
+    "cre": 260,
+    "cul": 261,
+    "ex": 262,
+    "sp": 263,
+    "ște": 264,
+    "ță": 265,
+    "ad": 266,
+    "aj": 267,
+    "per": 268,
+    "mb": 269,
+    "În": 270,
+    "ale": 271,
+    "ară": 272,
+    "foarte": 273,
+    "it": 274,
+    "mpă": 275,
+    "țin": 276,
+    "and": 277,
+    "cur": 278,
+    "fa": 279,
+    "for": 280,
+    "ing": 281,
+    "Da": 282,
+    "asta": 283,
+    "acest": 284,
+    "ală": 285,
+    "cum": 286,
+    "ună": 287,
+    "bine": 288,
+    "când": 289,
+    "rat": 290,
+    "rin": 291,
+    "ute": 292,
+    "țe": 293,
+    "mne": 294,
+    "oare": 295,
+    "pla": 296,
+    "uă": 297,
+    "poate": 298,
+    "rile": 299,
+    "tor": 300,
+    "Ce": 301,
+    "avoastră": 302,
+    "cumpă": 303,
+    "dar": 304,
+    "dă": 305,
+    "dumne": 306,
+    "dumneavoastră": 307,
+    "er": 308,
+    "ile": 309,
+    "sti": 310,
+    "duce": 311,
+    "na": 312,
+    "nă": 313,
+    "nevo": 314,
+    "th": 315,
+    "vre": 316,
+    "ța": 317,
+    "Ace": 318,
+    "cut": 319,
+    "mite": 320,
+    "produ": 321,
+    "aș": 322,
+    "tat": 323,
+    "timp": 324,
+    "înce": 325,
+    "Cu": 326,
+    "Se": 327,
+    "fel": 328,
+    "feri": 329,
+    "ptă": 330,
+    "pot": 331,
+    "putem": 332,
+    "sa": 333,
+    "două": 334,
+    "ga": 335,
+    "mer": 336,
+    "multe": 337,
+    "sul": 338,
+    "area": 339,
+    "be": 340,
+    "bil": 341,
+    "cal": 342,
+    "doar": 343,
+    "lăti": 344,
+    "nevoie": 345,
+    "rați": 346,
+    "rii": 347,
+    "scrie": 348,
+    "uni": 349,
+    "ver": 350,
+    "ap": 351,
+    "astă": 352,
+    "ază": 353,
+    "avem": 354,
+    "gu": 355,
+    "luc": 356,
+    "ven": 357,
+    "între": 358,
+    "cele": 359,
+    "comp": 360,
+    "dis": 361,
+    "ini": 362,
+    "lat": 363,
+    "trei": 364,
+    "ut": 365,
+    "zile": 366,
+    "Vă": 367,
+    "aco": 368,
+    "ct": 369,
+    "câte": 370,
+    "mine": 371,
+    "noi": 372,
+    "prob": 373,
+    "tâ": 374,
+    "încă": 375,
+    "Ele": 376,
+    "Un": 377,
+    "alte": 378,
+    "ație": 379,
+    "car": 380,
+    "dacă": 381,
+    "mu": 382,
+    "man": 383,
+    "prin": 384,
+    "tot": 385,
+    "unci": 386,
+    "za": 387,
+    "ția": 388,
+    "Am": 389,
+    "Dacă": 390,
+    "Pentru": 391,
+    "ainte": 392,
+    "apă": 393,
+    "cli": 394,
+    "cont": 395,
+    "mare": 396,
+    "meni": 397,
+    "mic": 398,
+    "pân": 399,
+    "spe": 400,
+    "spre": 401,
+    "turi": 402,
+    "într": 403,
+    "țele": 404,
+    "Pute": 405,
+    "den": 406,
+    "fiecare": 407,
+    "mat": 408,
+    "om": 409,
+    "peri": 410,
+    "ptămân": 411,
+    "spun": 412,
+    "săptămân": 413,
+    "tați": 414,
+    "tatea": 415,
+    "trebui": 416,
+    "vede": 417,
+    "was": 418,
+    "xi": 419,
+    "întâ": 420,
+    "Cum": 421,
+    "Este": 422,
+    "aju": 423,
+    "ba": 424,
+    "bo": 425,
+    "bă": 426,
+    "bur": 427,
+    "ces": 428,
+    "der": 429,
+    "eu": 430,
+    "gre": 431,
+    "mult": 432,
+    "nici": 433,
+    "pra": 434,
+    "pune": 435,
+    "rețe": 436,
+    "ruc": 437,
+    "scă": 438,
+    "ser": 439,
+    "ter": 440,
+    "uș": 441,
+    "La": 442,
+    "To": 443,
+    "af": 444,
+    "ame": 445,
+    "această": 446,
+    "ara": 447,
+    "buie": 448,
+    "cat": 449,
+    "che": 450,
+    "cei": 451,
+    "cel": 452,
+    "făcut": 453,
+    "ho": 454,
+    "iar": 455,
+    "ină": 456,
+    "noast": 457,
+    "noastre": 458,
+    "pa": 459,
+    "parte": 460,
+    "proble": 461,
+    "până": 462,
+    "tan": 463,
+    "toate": 464,
+    "tra": 465,
+    "ug": 466,
+    "țion": 467,
+    "Câ": 468,
+    "Elena": 469,
+    "Tre": 470,
+    "Trebuie": 471,
+    "acum": 472,
+    "acolo": 473,
+    "cin": 474,
+    "coman": 475,
+    "comb": 476,
+    "cătă": 477,
+    "dat": 478,
+    "dată": 479,
+    "dul": 480,
+    "fri": 481,
+    "fun": 482,
+    "imp": 483,
+    "lucru": 484,
+    "medi": 485,
+    "noastră": 486,
+    "poi": 487,
+    "putea": 488,
+    "puteți": 489,
+    "schi": 490,
+    "una": 491,
+    "vrea": 492,
+    "înainte": 493,
+    "Când": 494,
+    "apar": 495,
+    "arti": 496,
+    "came": 497,
+    "cea": 498,
+    "câteva": 499,
+    "dispo": 500,
+    "forma": 501,
+    "lap": 502,
+    "mar": 503,
+    "mente": 504,
+    "oase": 505,
+    "puțin": 506,
+    "rul": 507,
+    "sele": 508,
+    "stu": 509,
+    "toare": 510,
+    "tăți": 511,
+    "împ": 512,
+    "Ar": 513,
+    "Dar": 514,
+    "Puteți": 515,
+    "Vre": 516,
+    "ben": 517,
+    "bucătă": 518,
+    "clăti": 519,
+    "can": 520,
+    "casă": 521,
+    "chiar": 522,
+    "cât": 523,
+    "facem": 524,
+    "ferim": 525,
+    "folo": 526,
+    "gaz": 527,
+    "ier": 528,
+    "locu": 529,
+    "maș": 530,
+    "ob": 531,
+    "por": 532,
+    "răm": 533,
+    "tăm": 534,
+    "unde": 535,
+    "Mai": 536,
+    "ase": 537,
+    "alt": 538,
+    "ameste": 539,
+    "ante": 540,
+    "anu": 541,
+    "atunci": 542,
+    "col": 543,
+    "cole": 544,
+    "core": 545,
+    "combin": 546,
+    "dej": 547,
+    "dintre": 548,
+    "după": 549,
+    "ed": 550,
+    "ft": 551,
+    "ingre": 552,
+    "ingredi": 553,
+    "ju": 554,
+    "magaz": 555,
+    "mele": 556,
+    "oameni": 557,
+    "pră": 558,
+    "pt": 559,
+    "poți": 560,
+    "prăj": 561,
+    "ram": 562,
+    "res": 563,
+    "rez": 564,
+    "ria": 565,
+    "sare": 566,
+    "sat": 567,
+    "spu": 568,
+    "sun": 569,
+    "stru": 570,
+    "tament": 571,
+    "ură": 572,
+    "urile": 573,
+    "20": 574,
+    "Eu": 575,
+    "Pro": 576,
+    "aceste": 577,
+    "alu": 578,
+    "aran": 579,
+    "așa": 580,
+    "bani": 581,
+    "bile": 582,
+    "bucătărie": 583,
+    "clu": 584,
+    "cție": 585,
+    "cer": 586,
+    "dispozi": 587,
+    "enți": 588,
+    "fici": 589,
+    "fără": 590,
+    "ina": 591,
+    "lici": 592,
+    "mea": 593,
+    "menea": 594,
+    "oth": 595,
+    "oasă": 596,
+    "preț": 597,
+    "primi": 598,
+    "rambur": 599,
+    "stfel": 600,
+    "tiv": 601,
+    "tori": 602,
+    "tran": 603,
+    "tur": 604,
+    "ua": 605,
+    "zat": 606,
+    "Ș": 607,
+    "știi": 608,
+    "19": 609,
+    "Cre": 610,
+    "Po": 611,
+    "ade": 612,
+    "achi": 613,
+    "adau": 614,
+    "adaugă": 615,
+    "ane": 616,
+    "asemenea": 617,
+    "bună": 618,
+    "cați": 619,
+    "ceva": 620,
+    "consu": 621,
+    "dea": 622,
+    "es": 623,
+    "ează": 624,
+    "eni": 625,
+    "faci": 626,
+    "folosi": 627,
+    "gân": 628,
+    "ia": 629,
+    "iv": 630,
+    "informa": 631,
+    "ingredien": 632,
+    "jo": 633,
+    "magazin": 634,
+    "nou": 635,
+    "of": 636,
+    "ofe": 637,
+    "pat": 638,
+    "pie": 639,
+    "prie": 640,
+    "pun": 641,
+    "posi": 642,
+    "pres": 643,
+    "rând": 644,
+    "recoman": 645,
+    "spă": 646,
+    "sigu": 647,
+    "stul": 648,
+    "tine": 649,
+    "teh": 650,
+    "ușor": 651,
+    "vrei": 652,
+    "îți": 653,
+    "întâmp": 654,
+    "ține": 655,
+    "Care": 656,
+    "Oferim": 657,
+    "Pe": 658,
+    "Re": 659,
+    "ab": 660,
+    "apoi": 661,
+    "achizi": 662,
+    "aliment": 663,
+    "aluat": 664,
+    "apartament": 665,
+    "avea": 666,
+    "ația": 667,
+    "cle": 668,
+    "cte": 669,
+    "ciali": 670,
+    "cone": 671,
+    "combinație": 672,
+    "contin": 673,
+    "dist": 674,
+    "ener": 675,
+    "enții": 676,
+    "fruc": 677,
+    "ghe": 678,
+    "gray": 679,
+    "găm": 680,
+    "her": 681,
+    "impor": 682,
+    "inclu": 683,
+    "ind": 684,
+    "loc": 685,
+    "minute": 686,
+    "mplu": 687,
+    "nat": 688,
+    "nul": 689,
+    "nimic": 690,
+    "noș": 691,
+    "noștri": 692,
+    "one": 693,
+    "pli": 694,
+    "plăti": 695,
+    "posibil": 696,
+    "proie": 697,
+    "produs": 698,
+    "ran": 699,
+    "reț": 700,
+    "rugăm": 701,
+    "son": 702,
+    "sto": 703,
+    "suri": 704,
+    "surile": 705,
+    "sănă": 706,
+    "tie": 707,
+    "tem": 708,
+    "teri": 709,
+    "trece": 710,
+    "veri": 711,
+    "voi": 712,
+    "ției": 713,
+    "Ave": 714,
+    "Aș": 715,
+    "Acesta": 716,
+    "Dor": 717,
+    "Doroth": 718,
+    "Dorothy": 719,
+    "Fie": 720,
+    "Unde": 721,
+    "Vrei": 722,
+    "acasă": 723,
+    "aduce": 724,
+    "ața": 725,
+    "adă": 726,
+    "aveți": 727,
+    "bru": 728,
+    "bili": 729,
+    "cti": 730,
+    "cți": 731,
+    "ceea": 732,
+    "cen": 733,
+    "cii": 734,
+    "cinci": 735,
+    "clătite": 736,
+    "cumpără": 737,
+    "die": 738,
+    "des": 739,
+    "exi": 740,
+    "ful": 741,
+    "gani": 742,
+    "găsi": 743,
+    "had": 744,
+    "ide": 745,
+    "importan": 746,
+    "informații": 747,
+    "ki": 748,
+    "merge": 749,
+    "net": 750,
+    "nostru": 751,
+    "ok": 752,
+    "organi": 753,
+    "ptat": 754,
+    "pere": 755,
+    "potri": 756,
+    "progra": 757,
+    "probleme": 758,
+    "rți": 759,
+    "rare": 760,
+    "reună": 761,
+    "rom": 762,
+    "schimb": 763,
+    "servi": 764,
+    "supra": 765,
+    "săptămână": 766,
+    "tare": 767,
+    "toar": 768,
+    "trimite": 769,
+    "urmă": 770,
+    "vine": 771,
+    "vei": 772,
+    "versi": 773,
+    "vom": 774,
+    "we": 775,
+    "îl": 776,
+    "Acest": 777,
+    "Cred": 778,
+    "Câți": 779,
+    "Fiecare": 780,
+    "Mi": 781,
+    "The": 782,
+    "Vom": 783,
+    "adu": 784,
+    "acor": 785,
+    "acti": 786,
+    "ajun": 787,
+    "aliz": 788,
+    "amestecă": 789,
+    "aua": 790,
+    "bli": 791,
+    "bilă": 792,
+    "ck": 793,
+    "conec": 794,
+    "curs": 795,
+    "efici": 796,
+    "fac": 797,
+    "fin": 798,
+    "from": 799,
+    "fur": 800,
+    "frigi": 801,
+    "frigider": 802,
+    "garan": 803,
+    "gro": 804,
+    "gru": 805,
+    "gră": 806,
+    "gii": 807,
+    "greu": 808,
+    "hă": 809,
+    "is": 810,
+    "indi": 811,
+    "inter": 812,
+    "kilo": 813,
+    "lie": 814,
+    "lin": 815,
+    "line": 816,
+    "lun": 817,
+    "luri": 818,
+    "mește": 819,
+    "mici": 820,
+    "mode": 821,
+    "obi": 822,
+    "orice": 823,
+    "plă": 824,
+    "plan": 825,
+    "potrivi": 826,
+    "prez": 827,
+    "provo": 828,
+    "prăji": 829,
+    "rate": 830,
+    "reduce": 831,
+    "spi": 832,
+    "siste": 833,
+    "spui": 834,
+    "stat": 835,
+    "studen": 836,
+    "sub": 837,
+    "sus": 838,
+    "tează": 839,
+    "termin": 840,
+    "tili": 841,
+    "timpul": 842,
+    "torul": 843,
+    "unele": 844,
+    "veni": 845,
+    "verifi": 846,
+    "zut": 847,
+    "împreună": 848,
+    "începe": 849,
+    "începu": 850,
+    "30": 851,
+    "At": 852,
+    "Atunci": 853,
+    "Avem": 854,
+    "Cine": 855,
+    "Din": 856,
+    "Li": 857,
+    "Mă": 858,
+    "Ne": 859,
+    "Spe": 860,
+    "Sunt": 861,
+    "astfel": 862,
+    "aște": 863,
+    "ache": 864,
+    "aici": 865,
+    "ajuta": 866,
+    "ajută": 867,
+    "anul": 868,
+    "anumite": 869,
+    "artă": 870,
+    "ască": 871,
+    "atul": 872,
+    "atâ": 873,
+    "bal": 874,
+    "ban": 875,
+    "bar": 876,
+    "cțion": 877,
+    "cate": 878,
+    "calcul": 879,
+    "cută": 880,
+    "curtează": 881,
+    "căl": 882,
+    "călă": 883,
+    "căldu": 884,
+    "dor": 885,
+    "data": 886,
+    "deschi": 887,
+    "despre": 888,
+    "deja": 889,
+    "dige": 890,
+    "dispozitiv": 891,
+    "dori": 892,
+    "ei": 893,
+    "eli": 894,
+    "există": 895,
+    "faceți": 896,
+    "gul": 897,
+    "gur": 898,
+    "gheț": 899,
+    "găti": 900,
+    "ith": 901,
+    "lar": 902,
+    "lul": 903,
+    "luni": 904,
+    "lasă": 905,
+    "lapte": 906,
+    "laptele": 907,
+    "lua": 908,
+    "lui": 909,
+    "lumea": 910,
+    "metri": 911,
+    "mulți": 912,
+    "măsu": 913,
+    "nt": 914,
+    "neces": 915,
+    "nive": 916,
+    "numește": 917,
+    "nutri": 918,
+    "oi": 919,
+    "op": 920,
+    "ore": 921,
+    "oarea": 922,
+    "online": 923,
+    "oraș": 924,
+    "oră": 925,
+    "pare": 926,
+    "pul": 927,
+    "partea": 928,
+    "patru": 929,
+    "place": 930,
+    "prea": 931,
+    "prefe": 932,
+    "prescurtează": 933,
+    "prima": 934,
+    "priete": 935,
+    "problemă": 936,
+    "produsul": 937,
+    "ry": 938,
+    "rapi": 939,
+    "rambursare": 940,
+    "resa": 941,
+    "recomandă": 942,
+    "rezul": 943,
+    "rețetă": 944,
+    "sim": 945,
+    "solu": 946,
+    "spălat": 947,
+    "tali": 948,
+    "tale": 949,
+    "tax": 950,
+    "telefo": 951,
+    "that": 952,
+    "they": 953,
+    "toată": 954,
+    "trecut": 955,
+    "utili": 956,
+    "unui": 957,
+    "vin": 958,
+    "vedea": 959,
+    "vizi": 960,
+    "vreau": 961,
+    "văzut": 962,
+    "with": 963,
+    "zează": 964,
+    "zahă": 965,
+    "însă": 966,
+    "întreb": 967,
+    "țiile": 968,
+    "12": 969,
+    "Ai": 970,
+    "Apoi": 971,
+    "Cur": 972,
+    "Dori": 973,
+    "Du": 974,
+    "Doriți": 975,
+    "Iar": 976,
+    "In": 977,
+    "Stu": 978,
+    "Su": 979,
+    "Sun": 980,
+    "Speciali": 981,
+    "Specialiștii": 982,
+    "Uni": 983,
+    "Voi": 984,
+    "ada": 985,
+    "aface": 986,
+    "arie": 987,
+    "asigu": 988,
+    "actu": 989,
+    "acel": 990,
+    "acord": 991,
+    "adresa": 992,
+    "afară": 993,
+    "aia": 994,
+    "altă": 995,
+    "ament": 996,
+    "anti": 997,
+    "anță": 998,
+    "aram": 999,
+    "ard": 1000,
+    "articol": 1001,
+    "articole": 1002,
+    "atât": 1003,
+    "bun": 1004,
+    "bune": 1005,
+    "bilier": 1006,
+    "ch": 1007,
+    "cie": 1008,
+    "cine": 1009,
+    "ctri": 1010,
+    "ctu": 1011,
+    "cali": 1012,
+    "caz": 1013,
+    "cald": 1014,
+    "carne": 1015,
+    "clic": 1016,
+    "copi": 1017,
+    "continu": 1018,
+    "corect": 1019,
+    "cup": 1020,
+    "cumpăr": 1021,
+    "cursul": 1022,
+    "dare": 1023,
+    "dre": 1024,
+    "date": 1025,
+    "deci": 1026,
+    "delici": 1027,
+    "detali": 1028,
+    "dez": 1029,
+    "dejun": 1030,
+    "difi": 1031,
+    "dimine": 1032,
+    "doriți": 1033,
+    "echi": 1034,
+    "electri": 1035,
+    "far": 1036,
+    "fructe": 1037,
+    "ftw": 1038,
+    "ftware": 1039,
+    "funcție": 1040,
+    "gal": 1041,
+    "gen": 1042,
+    "go": 1043,
+    "grat": 1044,
+    "gratui": 1045,
+    "gândi": 1046,
+    "ist": 1047,
+    "indivi": 1048,
+    "individu": 1049,
+    "ingredientele": 1050,
+    "kilogra": 1051,
+    "ll": 1052,
+    "lni": 1053,
+    "lii": 1054,
+    "look": 1055,
+    "mon": 1056,
+    "mail": 1057,
+    "meu": 1058,
+    "mințele": 1059,
+    "mobilier": 1060,
+    "modifi": 1061,
+    "moment": 1062,
+    "monet": 1063,
+    "model": 1064,
+    "monetară": 1065,
+    "mpărți": 1066,
+    "mului": 1067,
+    "mătate": 1068,
+    "nor": 1069,
+    "numai": 1070,
+    "odată": 1071,
+    "oferi": 1072,
+    "oarece": 1073,
+    "obicei": 1074,
+    "oferă": 1075,
+    "paci": 1076,
+    "parti": 1077,
+    "permite": 1078,
+    "perso": 1079,
+    "person": 1080,
+    "pliment": 1081,
+    "pon": 1082,
+    "prepar": 1083,
+    "prezent": 1084,
+    "proces": 1085,
+    "propri": 1086,
+    "produsele": 1087,
+    "roa": 1088,
+    "rest": 1089,
+    "reze": 1090,
+    "rețea": 1091,
+    "saram": 1092,
+    "sați": 1093,
+    "sfe": 1094,
+    "sing": 1095,
+    "sea": 1096,
+    "secre": 1097,
+    "servici": 1098,
+    "sigur": 1099,
+    "software": 1100,
+    "spați": 1101,
+    "spor": 1102,
+    "speci": 1103,
+    "stră": 1104,
+    "stic": 1105,
+    "suma": 1106,
+    "supliment": 1107,
+    "sur": 1108,
+    "sănăt": 1109,
+    "săptămâni": 1110,
+    "ten": 1111,
+    "teți": 1112,
+    "tit": 1113,
+    "totul": 1114,
+    "tura": 1115,
+    "turile": 1116,
+    "umi": 1117,
+    "ugh": 1118,
+    "ulti": 1119,
+    "unei": 1120,
+    "vani": 1121,
+    "vara": 1122,
+    "vacan": 1123,
+    "vari": 1124,
+    "zarea": 1125,
+    "zece": 1126,
+    "Îmi": 1127,
+    "âr": 1128,
+    "îi": 1129,
+    "îmi": 1130,
+    "împărți": 1131,
+    "își": 1132,
+    "îngheț": 1133,
+    "înlocu": 1134,
+    "învă": 1135,
+    "încer": 1136,
+    "Și": 1137,
+    "ținut": 1138,
+    "00": 1139,
+    "14": 1140,
+    "2019": 1141,
+    "Astfel": 1142,
+    "Aunt": 1143,
+    "Aceste": 1144,
+    "Co": 1145,
+    "Cursurile": 1146,
+    "Cât": 1147,
+    "După": 1148,
+    "Em": 1149,
+    "Exi": 1150,
+    "Există": 1151,
+    "Hen": 1152,
+    "Henry": 1153,
+    "Numele": 1154,
+    "Per": 1155,
+    "Pot": 1156,
+    "Produ": 1157,
+    "Putem": 1158,
+    "Ro": 1159,
+    "Român": 1160,
+    "Să": 1161,
+    "Studen": 1162,
+    "Studenții": 1163,
+    "Toto": 1164,
+    "Ul": 1165,
+    "Uncle": 1166,
+    "Unitatea": 1167,
+    "Va": 1168,
+    "Ve": 1169,
+    "aer": 1170,
+    "afe": 1171,
+    "ape": 1172,
+    "apro": 1173,
+    "ari": 1174,
+    "acce": 1175,
+    "acesta": 1176,
+    "all": 1177,
+    "alul": 1178,
+    "ales": 1179,
+    "alimente": 1180,
+    "alitate": 1181,
+    "anali": 1182,
+    "anele": 1183,
+    "apa": 1184,
+    "apli": 1185,
+    "aro": 1186,
+    "articolul": 1187,
+    "aur": 1188,
+    "avut": 1189,
+    "așe": 1190,
+    "ații": 1191,
+    "benefici": 1192,
+    "bog": 1193,
+    "cor": 1194,
+    "cun": 1195,
+    "cado": 1196,
+    "camere": 1197,
+    "carea": 1198,
+    "chiria": 1199,
+    "cio": 1200,
+    "cip": 1201,
+    "clienți": 1202,
+    "clienții": 1203,
+    "com": 1204,
+    "compen": 1205,
+    "comple": 1206,
+    "condi": 1207,
+    "conta": 1208,
+    "continuare": 1209,
+    "cremă": 1210,
+    "crește": 1211,
+    "curi": 1212,
+    "cură": 1213,
+    "cumpărături": 1214,
+    "cuptor": 1215,
+    "căm": 1216,
+    "căru": 1217,
+    "decât": 1218,
+    "depă": 1219,
+    "delicioasă": 1220,
+    "dispozitivul": 1221,
+    "dormi": 1222,
+    "edi": 1223,
+    "efe": 1224,
+    "el": 1225,
+    "esti": 1226,
+    "ever": 1227,
+    "euro": 1228,
+    "flu": 1229,
+    "fra": 1230,
+    "fru": 1231,
+    "fii": 1232,
+    "fir": 1233,
+    "foto": 1234,
+    "gaj": 1235,
+    "gin": 1236,
+    "gr": 1237,
+    "gri": 1238,
+    "garanție": 1239,
+    "gras": 1240,
+    "iul": 1241,
+    "ieft": 1242,
+    "important": 1243,
+    "invi": 1244,
+    "ingrediente": 1245,
+    "inii": 1246,
+    "interes": 1247,
+    "itor": 1248,
+    "jumătate": 1249,
+    "lini": 1250,
+    "ly": 1251,
+    "lzi": 1252,
+    "lal": 1253,
+    "larea": 1254,
+    "led": 1255,
+    "lip": 1256,
+    "lit": 1257,
+    "lon": 1258,
+    "long": 1259,
+    "looked": 1260,
+    "lucră": 1261,
+    "mas": 1262,
+    "mați": 1263,
+    "martie": 1264,
+    "mativ": 1265,
+    "mașină": 1266,
+    "mere": 1267,
+    "mentele": 1268,
+    "micul": 1269,
+    "mig": 1270,
+    "mod": 1271,
+    "mură": 1272,
+    "mulț": 1273,
+    "mulțumi": 1274,
+    "nați": 1275,
+    "nică": 1276,
+    "oară": 1277,
+    "ou": 1278,
+    "oale": 1279,
+    "oamenilor": 1280,
+    "onul": 1281,
+    "ora": 1282,
+    "orul": 1283,
+    "orii": 1284,
+    "pen": 1285,
+    "ple": 1286,
+    "pta": 1287,
+    "petrece": 1288,
+    "prote": 1289,
+    "produse": 1290,
+    "proiect": 1291,
+    "păt": 1292,
+    "rece": 1293,
+    "recompen": 1294,
+    "redu": 1295,
+    "retur": 1296,
+    "rează": 1297,
+    "rezer": 1298,
+    "rândul": 1299,
+    "rămân": 1300,
+    "rău": 1301,
+    "sal": 1302,
+    "sarea": 1303,
+    "sco": 1304,
+    "scu": 1305,
+    "she": 1306,
+    "scri": 1307,
+    "sem": 1308,
+    "side": 1309,
+    "simplu": 1310,
+    "site": 1311,
+    "spus": 1312,
+    "strat": 1313,
+    "struc": 1314,
+    "stele": 1315,
+    "sută": 1316,
+    "săr": 1317,
+    "tar": 1318,
+    "tată": 1319,
+    "tin": 1320,
+    "tel": 1321,
+    "tehnici": 1322,
+    "tive": 1323,
+    "tății": 1324,
+    "ura": 1325,
+    "ugră": 1326,
+    "uld": 1327,
+    "unea": 1328,
+    "unul": 1329,
+    "unț": 1330,
+    "urii": 1331,
+    "vân": 1332,
+    "vedeți": 1333,
+    "venit": 1334,
+    "volu": 1335,
+    "vorbi": 1336,
+    "wa": 1337,
+    "whi": 1338,
+    "zugră": 1339,
+    "zeci": 1340,
+    "zilei": 1341,
+    "âine": 1342,
+    "âne": 1343,
+    "împărțim": 1344,
+    "înc": 1345,
+    "început": 1346,
+    "încălzi": 1347,
+    "înghețată": 1348,
+    "Ă": 1349,
+    "ăm": 1350,
+    "șe": 1351,
+    "țara": 1352,
+    "15": 1354,
+    "98": 1355,
+    "Apar": 1356,
+    "Apă": 1357,
+    "Asigu": 1358,
+    "Au": 1359,
+    "Aște": 1360,
+    "Ați": 1361,
+    "Această": 1362,
+    "Asigurați": 1363,
+    "Bu": 1364,
+    "Con": 1365,
+    "Dună": 1366,
+    "Ei": 1367,
+    "Garan": 1368,
+    "Garanția": 1369,
+    "No": 1370,
+    "Preț": 1371,
+    "Prin": 1372,
+    "Prețul": 1373,
+    "România": 1374,
+    "Toate": 1375,
+    "Veți": 1376,
+    "abil": 1377,
+    "ami": 1378,
+    "apo": 1379,
+    "avi": 1380,
+    "ață": 1381,
+    "acces": 1382,
+    "acoperi": 1383,
+    "activa": 1384,
+    "activi": 1385,
+    "adevă": 1386,
+    "aduc": 1387,
+    "adău": 1388,
+    "adăug": 1389,
+    "adăuga": 1390,
+    "afaceri": 1391,
+    "afecți": 1392,
+    "alimentația": 1393,
+    "amen": 1394,
+    "ană": 1395,
+    "apartamentul": 1396,
+    "apome": 1397,
+    "aproxi": 1398,
+    "aproximativ": 1399,
+    "art": 1400,
+    "ata": 1401,
+    "ator": 1402,
+    "atori": 1403,
+    "bla": 1404,
+    "bor": 1405,
+    "by": 1406,
+    "balcon": 1407,
+    "banii": 1408,
+    "bol": 1409,
+    "bogate": 1410,
+    "bruarie": 1411,
+    "bucu": 1412,
+    "bui": 1413,
+    "cată": 1414,
+    "cla": 1415,
+    "clar": 1416,
+    "clo": 1417,
+    "cro": 1418,
+    "cto": 1419,
+    "cad": 1420,
+    "cafe": 1421,
+    "cale": 1422,
+    "cani": 1423,
+    "cap": 1424,
+    "cau": 1425,
+    "cameră": 1426,
+    "chitan": 1427,
+    "cod": 1428,
+    "could": 1429,
+    "covor": 1430,
+    "confor": 1431,
+    "conțin": 1432,
+    "copii": 1433,
+    "corespun": 1434,
+    "cred": 1435,
+    "creștere": 1436,
+    "cumpărat": 1437,
+    "cumpărați": 1438,
+    "cuno": 1439,
+    "cursuri": 1440,
+    "câști": 1441,
+    "călăto": 1442,
+    "călătorie": 1443,
+    "cărui": 1444,
+    "dale": 1445,
+    "destul": 1446,
+    "deauna": 1447,
+    "dezvo": 1448,
+    "dezvol": 1449,
+    "diferi": 1450,
+    "dimen": 1451,
+    "diu": 1452,
+    "dimensi": 1453,
+    "dimineața": 1454,
+    "dintr": 1455,
+    "dispozitive": 1456,
+    "distri": 1457,
+    "doi": 1458,
+    "door": 1459,
+    "dov": 1460,
+    "dovle": 1461,
+    "dovlecei": 1462,
+    "dure": 1463,
+    "duri": 1464,
+    "evi": 1465,
+    "evolu": 1466,
+    "ească": 1467,
+    "eligi": 1468,
+    "eng": 1469,
+    "engle": 1470,
+    "engleză": 1471,
+    "esenți": 1472,
+    "every": 1473,
+    "experi": 1474,
+    "extra": 1475,
+    "fle": 1476,
+    "flo": 1477,
+    "fu": 1478,
+    "facă": 1479,
+    "fami": 1480,
+    "fața": 1481,
+    "februarie": 1482,
+    "ferea": 1483,
+    "fes": 1484,
+    "fereastră": 1485,
+    "ficat": 1486,
+    "fiecărui": 1487,
+    "final": 1488,
+    "foc": 1489,
+    "frage": 1490,
+    "funcțion": 1491,
+    "făcută": 1492,
+    "gie": 1493,
+    "grade": 1494,
+    "grij": 1495,
+    "groza": 1496,
+    "grozavă": 1497,
+    "hen": 1498,
+    "his": 1499,
+    "hou": 1500,
+    "house": 1501,
+    "ima": 1502,
+    "ieși": 1503,
+    "incer": 1504,
+    "int": 1505,
+    "include": 1506,
+    "isaj": 1507,
+    "iulie": 1508,
+    "jur": 1509,
+    "jos": 1510,
+    "ky": 1511,
+    "ling": 1512,
+    "lata": 1513,
+    "lează": 1514,
+    "legu": 1515,
+    "liv": 1516,
+    "liției": 1517,
+    "litt": 1518,
+    "little": 1519,
+    "lus": 1520,
+    "lucruri": 1521,
+    "mall": 1522,
+    "mari": 1523,
+    "masă": 1524,
+    "mbună": 1525,
+    "mbă": 1526,
+    "mei": 1527,
+    "merg": 1528,
+    "mereu": 1529,
+    "mică": 1530,
+    "mii": 1531,
+    "mili": 1532,
+    "migdale": 1533,
+    "minist": 1534,
+    "miteți": 1535,
+    "măn": 1536,
+    "mănân": 1537,
+    "măsură": 1538,
+    "negre": 1539,
+    "necesar": 1540,
+    "nivel": 1541,
+    "not": 1542,
+    "now": 1543,
+    "og": 1544,
+    "ol": 1545,
+    "oni": 1546,
+    "opt": 1547,
+    "ouă": 1548,
+    "oaie": 1549,
+    "ofer": 1550,
+    "organis": 1551,
+    "ouăle": 1552,
+    "pan": 1553,
+    "plus": 1554,
+    "ptați": 1555,
+    "ptul": 1556,
+    "pacient": 1557,
+    "peste": 1558,
+    "perat": 1559,
+    "perioa": 1560,
+    "persoane": 1561,
+    "piața": 1562,
+    "pisi": 1563,
+    "piele": 1564,
+    "plătim": 1565,
+    "preci": 1566,
+    "pregăti": 1567,
+    "preferin": 1568,
+    "prețuri": 1569,
+    "privi": 1570,
+    "proce": 1571,
+    "programul": 1572,
+    "proiecte": 1573,
+    "publi": 1574,
+    "pătrați": 1575,
+    "qu": 1576,
+    "rân": 1577,
+    "rația": 1578,
+    "recen": 1579,
+    "regul": 1580,
+    "ren": 1581,
+    "repar": 1582,
+    "respe": 1583,
+    "rească": 1584,
+    "reducere": 1585,
+    "rețeta": 1586,
+    "rilor": 1587,
+    "risi": 1588,
+    "roi": 1589,
+    "roși": 1590,
+    "rut": 1591,
+    "rămas": 1592,
+    "sca": 1593,
+    "sen": 1594,
+    "sf": 1595,
+    "small": 1596,
+    "semințele": 1597,
+    "sez": 1598,
+    "secret": 1599,
+    "simi": 1600,
+    "simp": 1601,
+    "simți": 1602,
+    "soci": 1603,
+    "sol": 1604,
+    "spațiu": 1605,
+    "speciali": 1606,
+    "stin": 1607,
+    "stra": 1608,
+    "stabili": 1609,
+    "studenți": 1610,
+    "suge": 1611,
+    "sănătoase": 1612,
+    "sărbă": 1613,
+    "tal": 1614,
+    "tei": 1615,
+    "tex": 1616,
+    "tehnicieni": 1617,
+    "temperat": 1618,
+    "termen": 1619,
+    "terior": 1620,
+    "terminat": 1621,
+    "thing": 1622,
+    "toarnă": 1623,
+    "totdeauna": 1624,
+    "trans": 1625,
+    "transpor": 1626,
+    "treptat": 1627,
+    "tări": 1628,
+    "tățile": 1629,
+    "us": 1630,
+    "utul": 1631,
+    "val": 1632,
+    "vechi": 1633,
+    "veste": 1634,
+    "venti": 1635,
+    "versiune": 1636,
+    "vorbe": 1637,
+    "vrem": 1638,
+    "way": 1639,
+    "were": 1640,
+    "zați": 1641,
+    "zbu": 1642,
+    "zahăr": 1643,
+    "zeaua": 1644,
+    "înalte": 1645,
+    "întoar": 1646,
+    "întotdeauna": 1647,
+    "înțele": 1648,
+    "înlocui": 1649,
+    "întrea": 1650,
+    "întâlni": 1651,
+    "învăț": 1652,
+    "țară": 1653,
+    "ționat": 1654,
+    "10": 1655,
+    "24": 1656,
+    "40": 1657,
+    "45": 1658,
+    "Ad": 1659,
+    "Aju": 1660,
+    "An": 1661,
+    "Asta": 1662,
+    "Aceasta": 1663,
+    "Acestea": 1664,
+    "Administ": 1665,
+    "Administrația": 1666,
+    "Ajutăm": 1667,
+    "Apartament": 1668,
+    "Apartamentul": 1669,
+    "Apăsați": 1670,
+    "Arti": 1671,
+    "Așa": 1672,
+    "Așteptați": 1673,
+    "Ca": 1674,
+    "Chi": 1675,
+    "Cel": 1676,
+    "Chiar": 1677,
+    "Comp": 1678,
+    "Câte": 1679,
+    "Deoarece": 1680,
+    "Dunării": 1681,
+    "Echi": 1682,
+    "Ex": 1683,
+    "Euro": 1684,
+    "Fă": 1685,
+    "Iată": 1686,
+    "Mul": 1687,
+    "Ni": 1688,
+    "Par": 1689,
+    "Poate": 1690,
+    "Por": 1691,
+    "Pri": 1692,
+    "Produsul": 1693,
+    "So": 1694,
+    "Sunteți": 1695,
+    "Tri": 1696,
+    "There": 1697,
+    "Tot": 1698,
+    "Ulterior": 1699,
+    "Vrem": 1700,
+    "When": 1701,
+    "acu": 1702,
+    "adi": 1703,
+    "aine": 1704,
+    "amp": 1705,
+    "abon": 1706,
+    "abor": 1707,
+    "ack": 1708,
+    "acea": 1709,
+    "aceasta": 1710,
+    "aceea": 1711,
+    "acela": 1712,
+    "acestea": 1713,
+    "acestei": 1714,
+    "achiziția": 1715,
+    "achiziție": 1716,
+    "actuali": 1717,
+    "adesea": 1718,
+    "adevărat": 1719,
+    "aducă": 1720,
+    "aerul": 1721,
+    "afla": 1722,
+    "afecțiuni": 1723,
+    "air": 1724,
+    "ajutorul": 1725,
+    "ajuns": 1726,
+    "alb": 1727,
+    "also": 1728,
+    "altceva": 1729,
+    "aluatul": 1730,
+    "aluatului": 1731,
+    "amb": 1732,
+    "amnă": 1733,
+    "amido": 1734,
+    "anie": 1735,
+    "ans": 1736,
+    "antre": 1737,
+    "anunț": 1738,
+    "anți": 1739,
+    "anteri": 1740,
+    "antio": 1741,
+    "antioxi": 1742,
+    "antioxid": 1743,
+    "apare": 1744,
+    "aproa": 1745,
+    "aplica": 1746,
+    "aproape": 1747,
+    "arul": 1748,
+    "astăzi": 1749,
+    "aude": 1750,
+    "aurante": 1751,
+    "avion": 1752,
+    "ației": 1753,
+    "bat": 1754,
+    "ble": 1755,
+    "bran": 1756,
+    "bagaj": 1757,
+    "baie": 1758,
+    "baz": 1759,
+    "bed": 1760,
+    "bezeaua": 1761,
+    "black": 1762,
+    "branș": 1763,
+    "branșați": 1764,
+    "but": 1765,
+    "buto": 1766,
+    "burse": 1767,
+    "butonul": 1768,
+    "bău": 1769,
+    "cmai": 1770,
+    "cta": 1771,
+    "ctele": 1772,
+    "ctul": 1773,
+    "camp": 1774,
+    "cana": 1775,
+    "case": 1776,
+    "cadrul": 1777,
+    "cadou": 1778,
+    "camera": 1779,
+    "canape": 1780,
+    "canicul": 1781,
+    "cazul": 1782,
+    "ceas": 1783,
+    "cere": 1784,
+    "cerea": 1785,
+    "ceaini": 1786,
+    "cereale": 1787,
+    "ched": 1788,
+    "chef": 1789,
+    "chefuri": 1790,
+    "cicle": 1791,
+    "cile": 1792,
+    "citit": 1793,
+    "cineva": 1794,
+    "ciocol": 1795,
+    "ciocolată": 1796,
+    "cloco": 1797,
+    "comer": 1798,
+    "cook": 1799,
+    "copt": 1800,
+    "cost": 1801,
+    "costă": 1802,
+    "comanda": 1803,
+    "combină": 1804,
+    "companie": 1805,
+    "complet": 1806,
+    "conside": 1807,
+    "const": 1808,
+    "consul": 1809,
+    "contex": 1810,
+    "conectat": 1811,
+    "conectați": 1812,
+    "consum": 1813,
+    "consumi": 1814,
+    "contro": 1815,
+    "continua": 1816,
+    "ctuarea": 1817,
+    "cuprin": 1818,
+    "culoarea": 1819,
+    "cultura": 1820,
+    "cumpere": 1821,
+    "cumpărare": 1822,
+    "cumpărăm": 1823,
+    "cursurile": 1824,
+    "curând": 1825,
+    "curăț": 1826,
+    "cări": 1827,
+    "cărți": 1828,
+    "către": 1829,
+    "călători": 1830,
+    "dați": 1831,
+    "dra": 1832,
+    "drea": 1833,
+    "daj": 1834,
+    "debranșați": 1835,
+    "declar": 1836,
+    "dei": 1837,
+    "dele": 1838,
+    "deloc": 1839,
+    "deo": 1840,
+    "deoarece": 1841,
+    "destin": 1842,
+    "deasupra": 1843,
+    "deschisă": 1844,
+    "detalii": 1845,
+    "dia": 1846,
+    "dire": 1847,
+    "dină": 1848,
+    "disponi": 1849,
+    "disponibilă": 1850,
+    "distanță": 1851,
+    "docu": 1852,
+    "domeni": 1853,
+    "doua": 1854,
+    "dovleceii": 1855,
+    "duceți": 1856,
+    "dulap": 1857,
+    "dureri": 1858,
+    "egal": 1859,
+    "eta": 1860,
+    "eveni": 1861,
+    "ey": 1862,
+    "ești": 1863,
+    "efectuarea": 1864,
+    "elev": 1865,
+    "elevi": 1866,
+    "electric": 1867,
+    "eligibil": 1868,
+    "ență": 1869,
+    "eneral": 1870,
+    "energi": 1871,
+    "expe": 1872,
+    "expi": 1873,
+    "experiență": 1874,
+    "expirat": 1875,
+    "eyes": 1876,
+    "fură": 1877,
+    "fapt": 1878,
+    "față": 1879,
+    "familie": 1880,
+    "feluri": 1881,
+    "fete": 1882,
+    "ficați": 1883,
+    "fiind": 1884,
+    "format": 1885,
+    "fotolii": 1886,
+    "friș": 1887,
+    "fructele": 1888,
+    "fulgii": 1889,
+    "furni": 1890,
+    "gaia": 1891,
+    "geni": 1892,
+    "gini": 1893,
+    "glarea": 1894,
+    "galben": 1895,
+    "garanția": 1896,
+    "gem": 1897,
+    "grală": 1898,
+    "grass": 1899,
+    "gratuit": 1900,
+    "great": 1901,
+    "griji": 1902,
+    "grup": 1903,
+    "grătar": 1904,
+    "gust": 1905,
+    "gânde": 1906,
+    "gândim": 1907,
+    "găte": 1908,
+    "haine": 1909,
+    "here": 1910,
+    "ilor": 1911,
+    "iarna": 1912,
+    "ideea": 1913,
+    "ieri": 1914,
+    "iești": 1915,
+    "ieți": 1916,
+    "ieftin": 1917,
+    "importante": 1918,
+    "inde": 1919,
+    "ins": 1920,
+    "instru": 1921,
+    "into": 1922,
+    "intra": 1923,
+    "ință": 1924,
+    "individuale": 1925,
+    "inele": 1926,
+    "integrală": 1927,
+    "isajele": 1928,
+    "itali": 1929,
+    "joi": 1930,
+    "kilogram": 1931,
+    "kilograme": 1932,
+    "luna": 1933,
+    "lună": 1934,
+    "lan": 1935,
+    "laugh": 1936,
+    "lator": 1937,
+    "lei": 1938,
+    "lia": 1939,
+    "licita": 1940,
+    "lindă": 1941,
+    "lipse": 1942,
+    "livrare": 1943,
+    "local": 1944,
+    "locuri": 1945,
+    "lume": 1946,
+    "lumin": 1947,
+    "lucrătoare": 1948,
+    "lungul": 1949,
+    "lăsat": 1950,
+    "mie": 1951,
+    "my": 1952,
+    "mând": 1953,
+    "masa": 1954,
+    "magazinului": 1955,
+    "mașina": 1956,
+    "mbunătăți": 1957,
+    "mes": 1958,
+    "mediat": 1959,
+    "medic": 1960,
+    "mediu": 1961,
+    "mergem": 1962,
+    "micro": 1963,
+    "ming": 1964,
+    "minun": 1965,
+    "minunat": 1966,
+    "moni": 1967,
+    "modifica": 1968,
+    "muj": 1969,
+    "muze": 1970,
+    "murături": 1971,
+    "mâna": 1972,
+    "mânt": 1973,
+    "măm": 1974,
+    "mănânci": 1975,
+    "natur": 1976,
+    "natura": 1977,
+    "naturale": 1978,
+    "națion": 1979,
+    "negru": 1980,
+    "nei": 1981,
+    "ner": 1982,
+    "nifi": 1983,
+    "nicio": 1984,
+    "nutrienți": 1985,
+    "oane": 1986,
+    "oferim": 1987,
+    "ozi": 1988,
+    "oacă": 1989,
+    "oala": 1990,
+    "obie": 1991,
+    "obțin": 1992,
+    "oglindă": 1993,
+    "onează": 1994,
+    "opți": 1995,
+    "origin": 1996,
+    "pache": 1997,
+    "pier": 1998,
+    "ps": 1999,
+    "ptate": 2000,
+    "pte": 2001,
+    "pâine": 2002,
+    "parcursul": 2003,
+    "particip": 2004,
+    "permi": 2005,
+    "perioadă": 2006,
+    "personal": 2007,
+    "plaj": 2008,
+    "plastic": 2009,
+    "play": 2010,
+    "porni": 2011,
+    "potrivită": 2012,
+    "praful": 2013,
+    "premie": 2014,
+    "preparare": 2015,
+    "prețul": 2016,
+    "primar": 2017,
+    "primul": 2018,
+    "prieteni": 2019,
+    "primit": 2020,
+    "proprie": 2021,
+    "provine": 2022,
+    "probabil": 2023,
+    "procesului": 2024,
+    "provoca": 2025,
+    "prăjit": 2026,
+    "prăjiți": 2027,
+    "pur": 2028,
+    "puri": 2029,
+    "roase": 2030,
+    "run": 2031,
+    "rzi": 2032,
+    "rarea": 2033,
+    "rapid": 2034,
+    "rapidă": 2035,
+    "reci": 2036,
+    "regi": 2037,
+    "reglarea": 2038,
+    "rent": 2039,
+    "resur": 2040,
+    "reached": 2041,
+    "restaurante": 2042,
+    "resurse": 2043,
+    "rezol": 2044,
+    "rezerv": 2045,
+    "rit": 2046,
+    "răci": 2047,
+    "răs": 2048,
+    "răspun": 2049,
+    "rămâne": 2050,
+    "sale": 2051,
+    "sky": 2052,
+    "soare": 2053,
+    "spo": 2054,
+    "sala": 2055,
+    "saramură": 2056,
+    "satis": 2057,
+    "scris": 2058,
+    "scăr": 2059,
+    "seală": 2060,
+    "seamnă": 2061,
+    "seara": 2062,
+    "seri": 2063,
+    "serie": 2064,
+    "semnat": 2065,
+    "serviciu": 2066,
+    "sezon": 2067,
+    "situ": 2068,
+    "siune": 2069,
+    "siguranță": 2070,
+    "singur": 2071,
+    "sisten": 2072,
+    "soluție": 2073,
+    "sondaj": 2074,
+    "spatul": 2075,
+    "special": 2076,
+    "sprezece": 2077,
+    "stați": 2078,
+    "sturoi": 2079,
+    "stăm": 2080,
+    "sucul": 2081,
+    "supor": 2082,
+    "suntem": 2083,
+    "sunteți": 2084,
+    "suplimentare": 2085,
+    "susțin": 2086,
+    "săptămâna": 2087,
+    "sărbăto": 2088,
+    "toale": 2089,
+    "tră": 2090
+  },
+  "merges": [
+    [
+      "",
+      ""
+    ],
+    [
+      "r",
+      "e"
+    ],
+    [
+      "t",
+      "e"
+    ],
+    [
+      "d",
+      "e"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "i",
+      "n"
+    ],
+    [
+      "r",
+      "i"
+    ],
+    [
+      "ț",
+      "i"
+    ],
+    [
+      "l",
+      "e"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "u",
+      "l"
+    ],
+    [
+      "c",
+      "e"
+    ],
+    [
+      "u",
+      "n"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "a",
+      "r"
+    ],
+    [
+      "s",
+      "t"
+    ],
+    [
+      "î",
+      "n"
+    ],
+    [
+      "e",
+      "n"
+    ],
+    [
+      "a",
+      "t"
+    ],
+    [
+      "s",
+      "ă"
+    ],
+    [
+      "c",
+      "a"
+    ],
+    [
+      "c",
+      "u"
+    ],
+    [
+      "o",
+      "r"
+    ],
+    [
+      "ș",
+      "i"
+    ],
+    [
+      "l",
+      "a"
+    ],
+    [
+      "s",
+      "e"
+    ],
+    [
+      "m",
+      "a"
+    ],
+    [
+      "c",
+      "ă"
+    ],
+    [
+      "c",
+      "o"
+    ],
+    [
+      "i",
+      "e"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "r",
+      "u"
+    ],
+    [
+      "a",
+      "n"
+    ],
+    [
+      "a",
+      "l"
+    ],
+    [
+      "p",
+      "e"
+    ],
+    [
+      "t",
+      "i"
+    ],
+    [
+      "en",
+      "t"
+    ],
+    [
+      "o",
+      "a"
+    ],
+    [
+      "s",
+      "te"
+    ],
+    [
+      "c",
+      "i"
+    ],
+    [
+      "r",
+      "a"
+    ],
+    [
+      "r",
+      "ă"
+    ],
+    [
+      "r",
+      "o"
+    ],
+    [
+      "t",
+      "a"
+    ],
+    [
+      "t",
+      "ă"
+    ],
+    [
+      "m",
+      "e"
+    ],
+    [
+      "n",
+      "e"
+    ],
+    [
+      "â",
+      "n"
+    ],
+    [
+      "t",
+      "re"
+    ],
+    [
+      "m",
+      "i"
+    ],
+    [
+      "v",
+      "e"
+    ],
+    [
+      "ent",
+      "ru"
+    ],
+    [
+      "l",
+      "i"
+    ],
+    [
+      "d",
+      "u"
+    ],
+    [
+      "m",
+      "p"
+    ],
+    [
+      "d",
+      "i"
+    ],
+    [
+      "n",
+      "u"
+    ],
+    [
+      "p",
+      "entru"
+    ],
+    [
+      "a",
+      "ce"
+    ],
+    [
+      "a",
+      "u"
+    ],
+    [
+      "b",
+      "u"
+    ],
+    [
+      "e",
+      "ste"
+    ],
+    [
+      "ma",
+      "i"
+    ],
+    [
+      "f",
+      "i"
+    ],
+    [
+      "in",
+      "e"
+    ],
+    [
+      "s",
+      "i"
+    ],
+    [
+      "f",
+      "e"
+    ],
+    [
+      "t",
+      "o"
+    ],
+    [
+      "f",
+      "o"
+    ],
+    [
+      "p",
+      "o"
+    ],
+    [
+      "a",
+      "re"
+    ],
+    [
+      "h",
+      "e"
+    ],
+    [
+      "ca",
+      "re"
+    ],
+    [
+      "p",
+      "ro"
+    ],
+    [
+      "l",
+      "u"
+    ],
+    [
+      "p",
+      "u"
+    ],
+    [
+      "s",
+      "u"
+    ],
+    [
+      "a",
+      "ți"
+    ],
+    [
+      "z",
+      "i"
+    ],
+    [
+      "d",
+      "in"
+    ],
+    [
+      "d",
+      "o"
+    ],
+    [
+      "l",
+      "o"
+    ],
+    [
+      "v",
+      "a"
+    ],
+    [
+      "co",
+      "n"
+    ],
+    [
+      "p",
+      "re"
+    ],
+    [
+      "u",
+      "i"
+    ],
+    [
+      "h",
+      "i"
+    ],
+    [
+      "n",
+      "i"
+    ],
+    [
+      "re",
+      "a"
+    ],
+    [
+      "m",
+      "ul"
+    ],
+    [
+      "v",
+      "i"
+    ],
+    [
+      "t",
+      "u"
+    ],
+    [
+      "a",
+      "m"
+    ],
+    [
+      "b",
+      "i"
+    ],
+    [
+      "p",
+      "ă"
+    ],
+    [
+      "at",
+      "ă"
+    ],
+    [
+      "n",
+      "o"
+    ],
+    [
+      "m",
+      "ă"
+    ],
+    [
+      "s",
+      "c"
+    ],
+    [
+      "un",
+      "t"
+    ],
+    [
+      "v",
+      "ă"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "e",
+      "le"
+    ],
+    [
+      "ri",
+      "e"
+    ],
+    [
+      "o",
+      "n"
+    ],
+    [
+      "ân",
+      "d"
+    ],
+    [
+      "e",
+      "a"
+    ],
+    [
+      "st",
+      "a"
+    ],
+    [
+      "v",
+      "o"
+    ],
+    [
+      "tre",
+      "bu"
+    ],
+    [
+      "a",
+      "i"
+    ],
+    [
+      "l",
+      "or"
+    ],
+    [
+      "m",
+      "en"
+    ],
+    [
+      "l",
+      "ă"
+    ],
+    [
+      "ta",
+      "te"
+    ],
+    [
+      "al",
+      "i"
+    ],
+    [
+      "z",
+      "ă"
+    ],
+    [
+      "d",
+      "a"
+    ],
+    [
+      "oa",
+      "st"
+    ],
+    [
+      "g",
+      "ă"
+    ],
+    [
+      "p",
+      "ar"
+    ],
+    [
+      "pu",
+      "te"
+    ],
+    [
+      "s",
+      "unt"
+    ],
+    [
+      "ți",
+      "i"
+    ],
+    [
+      "u",
+      "r"
+    ],
+    [
+      "ul",
+      "ui"
+    ],
+    [
+      "p",
+      "i"
+    ],
+    [
+      "f",
+      "ace"
+    ],
+    [
+      "N",
+      "u"
+    ],
+    [
+      "g",
+      "e"
+    ],
+    [
+      "m",
+      "o"
+    ],
+    [
+      "t",
+      "he"
+    ],
+    [
+      "un",
+      "e"
+    ],
+    [
+      "oa",
+      "te"
+    ],
+    [
+      "ți",
+      "e"
+    ],
+    [
+      "s",
+      "au"
+    ],
+    [
+      "t",
+      "ri"
+    ],
+    [
+      "o",
+      "ri"
+    ],
+    [
+      "fo",
+      "st"
+    ],
+    [
+      "ș",
+      "ti"
+    ],
+    [
+      "te",
+      "le"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "c",
+      "hi"
+    ],
+    [
+      "f",
+      "ie"
+    ],
+    [
+      "trebu",
+      "ie"
+    ],
+    [
+      "u",
+      "ri"
+    ],
+    [
+      "s",
+      "o"
+    ],
+    [
+      "a",
+      "ve"
+    ],
+    [
+      "oast",
+      "ră"
+    ],
+    [
+      "p",
+      "ri"
+    ],
+    [
+      "g",
+      "i"
+    ],
+    [
+      "g",
+      "ra"
+    ],
+    [
+      "in",
+      "te"
+    ],
+    [
+      "m",
+      "ân"
+    ],
+    [
+      "D",
+      "e"
+    ],
+    [
+      "a",
+      "te"
+    ],
+    [
+      "c",
+      "â"
+    ],
+    [
+      "m",
+      "ent"
+    ],
+    [
+      "st",
+      "ă"
+    ],
+    [
+      "t",
+      "r"
+    ],
+    [
+      "t",
+      "ul"
+    ],
+    [
+      "an",
+      "i"
+    ],
+    [
+      "m",
+      "in"
+    ],
+    [
+      "z",
+      "e"
+    ],
+    [
+      "f",
+      "ă"
+    ],
+    [
+      "v",
+      "or"
+    ],
+    [
+      "a",
+      "s"
+    ],
+    [
+      "a",
+      "v"
+    ],
+    [
+      "ar",
+      "te"
+    ],
+    [
+      "c",
+      "re"
+    ],
+    [
+      "c",
+      "ul"
+    ],
+    [
+      "e",
+      "x"
+    ],
+    [
+      "s",
+      "p"
+    ],
+    [
+      "ș",
+      "te"
+    ],
+    [
+      "ț",
+      "ă"
+    ],
+    [
+      "a",
+      "d"
+    ],
+    [
+      "a",
+      "j"
+    ],
+    [
+      "pe",
+      "r"
+    ],
+    [
+      "m",
+      "b"
+    ],
+    [
+      "Î",
+      "n"
+    ],
+    [
+      "a",
+      "le"
+    ],
+    [
+      "ar",
+      "ă"
+    ],
+    [
+      "fo",
+      "arte"
+    ],
+    [
+      "i",
+      "t"
+    ],
+    [
+      "mp",
+      "ă"
+    ],
+    [
+      "ț",
+      "in"
+    ],
+    [
+      "an",
+      "d"
+    ],
+    [
+      "cu",
+      "r"
+    ],
+    [
+      "f",
+      "a"
+    ],
+    [
+      "f",
+      "or"
+    ],
+    [
+      "in",
+      "g"
+    ],
+    [
+      "D",
+      "a"
+    ],
+    [
+      "a",
+      "sta"
+    ],
+    [
+      "ace",
+      "st"
+    ],
+    [
+      "al",
+      "ă"
+    ],
+    [
+      "cu",
+      "m"
+    ],
+    [
+      "un",
+      "ă"
+    ],
+    [
+      "b",
+      "ine"
+    ],
+    [
+      "c",
+      "ând"
+    ],
+    [
+      "r",
+      "at"
+    ],
+    [
+      "r",
+      "in"
+    ],
+    [
+      "u",
+      "te"
+    ],
+    [
+      "ț",
+      "e"
+    ],
+    [
+      "m",
+      "ne"
+    ],
+    [
+      "oa",
+      "re"
+    ],
+    [
+      "p",
+      "la"
+    ],
+    [
+      "u",
+      "ă"
+    ],
+    [
+      "p",
+      "oate"
+    ],
+    [
+      "ri",
+      "le"
+    ],
+    [
+      "t",
+      "or"
+    ],
+    [
+      "C",
+      "e"
+    ],
+    [
+      "av",
+      "oastră"
+    ],
+    [
+      "cu",
+      "mpă"
+    ],
+    [
+      "d",
+      "ar"
+    ],
+    [
+      "d",
+      "ă"
+    ],
+    [
+      "du",
+      "mne"
+    ],
+    [
+      "dumne",
+      "avoastră"
+    ],
+    [
+      "e",
+      "r"
+    ],
+    [
+      "i",
+      "le"
+    ],
+    [
+      "st",
+      "i"
+    ],
+    [
+      "du",
+      "ce"
+    ],
+    [
+      "n",
+      "a"
+    ],
+    [
+      "n",
+      "ă"
+    ],
+    [
+      "ne",
+      "vo"
+    ],
+    [
+      "t",
+      "h"
+    ],
+    [
+      "v",
+      "re"
+    ],
+    [
+      "ț",
+      "a"
+    ],
+    [
+      "A",
+      "ce"
+    ],
+    [
+      "cu",
+      "t"
+    ],
+    [
+      "mi",
+      "te"
+    ],
+    [
+      "pro",
+      "du"
+    ],
+    [
+      "a",
+      "ș"
+    ],
+    [
+      "t",
+      "at"
+    ],
+    [
+      "ti",
+      "mp"
+    ],
+    [
+      "în",
+      "ce"
+    ],
+    [
+      "C",
+      "u"
+    ],
+    [
+      "S",
+      "e"
+    ],
+    [
+      "fe",
+      "l"
+    ],
+    [
+      "fe",
+      "ri"
+    ],
+    [
+      "p",
+      "tă"
+    ],
+    [
+      "po",
+      "t"
+    ],
+    [
+      "pute",
+      "m"
+    ],
+    [
+      "s",
+      "a"
+    ],
+    [
+      "do",
+      "uă"
+    ],
+    [
+      "g",
+      "a"
+    ],
+    [
+      "me",
+      "r"
+    ],
+    [
+      "mul",
+      "te"
+    ],
+    [
+      "s",
+      "ul"
+    ],
+    [
+      "are",
+      "a"
+    ],
+    [
+      "b",
+      "e"
+    ],
+    [
+      "bi",
+      "l"
+    ],
+    [
+      "ca",
+      "l"
+    ],
+    [
+      "do",
+      "ar"
+    ],
+    [
+      "lă",
+      "ti"
+    ],
+    [
+      "nevo",
+      "ie"
+    ],
+    [
+      "ra",
+      "ți"
+    ],
+    [
+      "ri",
+      "i"
+    ],
+    [
+      "sc",
+      "rie"
+    ],
+    [
+      "un",
+      "i"
+    ],
+    [
+      "ve",
+      "r"
+    ],
+    [
+      "a",
+      "p"
+    ],
+    [
+      "a",
+      "stă"
+    ],
+    [
+      "a",
+      "ză"
+    ],
+    [
+      "ave",
+      "m"
+    ],
+    [
+      "g",
+      "u"
+    ],
+    [
+      "lu",
+      "c"
+    ],
+    [
+      "v",
+      "en"
+    ],
+    [
+      "în",
+      "tre"
+    ],
+    [
+      "ce",
+      "le"
+    ],
+    [
+      "co",
+      "mp"
+    ],
+    [
+      "di",
+      "s"
+    ],
+    [
+      "in",
+      "i"
+    ],
+    [
+      "l",
+      "at"
+    ],
+    [
+      "tre",
+      "i"
+    ],
+    [
+      "u",
+      "t"
+    ],
+    [
+      "zi",
+      "le"
+    ],
+    [
+      "V",
+      "ă"
+    ],
+    [
+      "a",
+      "co"
+    ],
+    [
+      "c",
+      "t"
+    ],
+    [
+      "câ",
+      "te"
+    ],
+    [
+      "m",
+      "ine"
+    ],
+    [
+      "no",
+      "i"
+    ],
+    [
+      "pro",
+      "b"
+    ],
+    [
+      "t",
+      "â"
+    ],
+    [
+      "în",
+      "că"
+    ],
+    [
+      "E",
+      "le"
+    ],
+    [
+      "U",
+      "n"
+    ],
+    [
+      "al",
+      "te"
+    ],
+    [
+      "ați",
+      "e"
+    ],
+    [
+      "c",
+      "ar"
+    ],
+    [
+      "da",
+      "că"
+    ],
+    [
+      "m",
+      "u"
+    ],
+    [
+      "ma",
+      "n"
+    ],
+    [
+      "p",
+      "rin"
+    ],
+    [
+      "to",
+      "t"
+    ],
+    [
+      "un",
+      "ci"
+    ],
+    [
+      "z",
+      "a"
+    ],
+    [
+      "ți",
+      "a"
+    ],
+    [
+      "A",
+      "m"
+    ],
+    [
+      "Da",
+      "că"
+    ],
+    [
+      "P",
+      "entru"
+    ],
+    [
+      "a",
+      "inte"
+    ],
+    [
+      "a",
+      "pă"
+    ],
+    [
+      "c",
+      "li"
+    ],
+    [
+      "con",
+      "t"
+    ],
+    [
+      "ma",
+      "re"
+    ],
+    [
+      "men",
+      "i"
+    ],
+    [
+      "mi",
+      "c"
+    ],
+    [
+      "p",
+      "ân"
+    ],
+    [
+      "s",
+      "pe"
+    ],
+    [
+      "s",
+      "pre"
+    ],
+    [
+      "tu",
+      "ri"
+    ],
+    [
+      "în",
+      "tr"
+    ],
+    [
+      "ț",
+      "ele"
+    ],
+    [
+      "P",
+      "ute"
+    ],
+    [
+      "de",
+      "n"
+    ],
+    [
+      "fie",
+      "care"
+    ],
+    [
+      "m",
+      "at"
+    ],
+    [
+      "o",
+      "m"
+    ],
+    [
+      "pe",
+      "ri"
+    ],
+    [
+      "ptă",
+      "mân"
+    ],
+    [
+      "sp",
+      "un"
+    ],
+    [
+      "să",
+      "ptămân"
+    ],
+    [
+      "ta",
+      "ți"
+    ],
+    [
+      "tate",
+      "a"
+    ],
+    [
+      "trebu",
+      "i"
+    ],
+    [
+      "ve",
+      "de"
+    ],
+    [
+      "w",
+      "as"
+    ],
+    [
+      "x",
+      "i"
+    ],
+    [
+      "în",
+      "tâ"
+    ],
+    [
+      "Cu",
+      "m"
+    ],
+    [
+      "E",
+      "ste"
+    ],
+    [
+      "aj",
+      "u"
+    ],
+    [
+      "b",
+      "a"
+    ],
+    [
+      "b",
+      "o"
+    ],
+    [
+      "b",
+      "ă"
+    ],
+    [
+      "bu",
+      "r"
+    ],
+    [
+      "ce",
+      "s"
+    ],
+    [
+      "de",
+      "r"
+    ],
+    [
+      "e",
+      "u"
+    ],
+    [
+      "g",
+      "re"
+    ],
+    [
+      "mul",
+      "t"
+    ],
+    [
+      "ni",
+      "ci"
+    ],
+    [
+      "p",
+      "ra"
+    ],
+    [
+      "p",
+      "une"
+    ],
+    [
+      "re",
+      "țe"
+    ],
+    [
+      "ru",
+      "c"
+    ],
+    [
+      "s",
+      "că"
+    ],
+    [
+      "se",
+      "r"
+    ],
+    [
+      "te",
+      "r"
+    ],
+    [
+      "u",
+      "ș"
+    ],
+    [
+      "L",
+      "a"
+    ],
+    [
+      "T",
+      "o"
+    ],
+    [
+      "a",
+      "f"
+    ],
+    [
+      "a",
+      "me"
+    ],
+    [
+      "ace",
+      "astă"
+    ],
+    [
+      "ar",
+      "a"
+    ],
+    [
+      "bu",
+      "ie"
+    ],
+    [
+      "c",
+      "at"
+    ],
+    [
+      "c",
+      "he"
+    ],
+    [
+      "ce",
+      "i"
+    ],
+    [
+      "ce",
+      "l"
+    ],
+    [
+      "fă",
+      "cut"
+    ],
+    [
+      "h",
+      "o"
+    ],
+    [
+      "i",
+      "ar"
+    ],
+    [
+      "in",
+      "ă"
+    ],
+    [
+      "n",
+      "oast"
+    ],
+    [
+      "noast",
+      "re"
+    ],
+    [
+      "p",
+      "a"
+    ],
+    [
+      "par",
+      "te"
+    ],
+    [
+      "prob",
+      "le"
+    ],
+    [
+      "pân",
+      "ă"
+    ],
+    [
+      "t",
+      "an"
+    ],
+    [
+      "t",
+      "oate"
+    ],
+    [
+      "t",
+      "ra"
+    ],
+    [
+      "u",
+      "g"
+    ],
+    [
+      "ți",
+      "on"
+    ],
+    [
+      "C",
+      "â"
+    ],
+    [
+      "Ele",
+      "na"
+    ],
+    [
+      "T",
+      "re"
+    ],
+    [
+      "Tre",
+      "buie"
+    ],
+    [
+      "a",
+      "cum"
+    ],
+    [
+      "aco",
+      "lo"
+    ],
+    [
+      "c",
+      "in"
+    ],
+    [
+      "co",
+      "man"
+    ],
+    [
+      "co",
+      "mb"
+    ],
+    [
+      "că",
+      "tă"
+    ],
+    [
+      "d",
+      "at"
+    ],
+    [
+      "d",
+      "ată"
+    ],
+    [
+      "d",
+      "ul"
+    ],
+    [
+      "f",
+      "ri"
+    ],
+    [
+      "f",
+      "un"
+    ],
+    [
+      "i",
+      "mp"
+    ],
+    [
+      "luc",
+      "ru"
+    ],
+    [
+      "me",
+      "di"
+    ],
+    [
+      "n",
+      "oastră"
+    ],
+    [
+      "po",
+      "i"
+    ],
+    [
+      "pute",
+      "a"
+    ],
+    [
+      "pute",
+      "ți"
+    ],
+    [
+      "sc",
+      "hi"
+    ],
+    [
+      "un",
+      "a"
+    ],
+    [
+      "v",
+      "rea"
+    ],
+    [
+      "în",
+      "ainte"
+    ],
+    [
+      "C",
+      "ând"
+    ],
+    [
+      "a",
+      "par"
+    ],
+    [
+      "ar",
+      "ti"
+    ],
+    [
+      "ca",
+      "me"
+    ],
+    [
+      "ce",
+      "a"
+    ],
+    [
+      "câte",
+      "va"
+    ],
+    [
+      "dis",
+      "po"
+    ],
+    [
+      "for",
+      "ma"
+    ],
+    [
+      "la",
+      "p"
+    ],
+    [
+      "m",
+      "ar"
+    ],
+    [
+      "men",
+      "te"
+    ],
+    [
+      "oa",
+      "se"
+    ],
+    [
+      "pu",
+      "țin"
+    ],
+    [
+      "r",
+      "ul"
+    ],
+    [
+      "se",
+      "le"
+    ],
+    [
+      "st",
+      "u"
+    ],
+    [
+      "t",
+      "oare"
+    ],
+    [
+      "tă",
+      "ți"
+    ],
+    [
+      "î",
+      "mp"
+    ],
+    [
+      "A",
+      "r"
+    ],
+    [
+      "D",
+      "ar"
+    ],
+    [
+      "Pute",
+      "ți"
+    ],
+    [
+      "V",
+      "re"
+    ],
+    [
+      "b",
+      "en"
+    ],
+    [
+      "bu",
+      "cătă"
+    ],
+    [
+      "c",
+      "lăti"
+    ],
+    [
+      "ca",
+      "n"
+    ],
+    [
+      "ca",
+      "să"
+    ],
+    [
+      "chi",
+      "ar"
+    ],
+    [
+      "câ",
+      "t"
+    ],
+    [
+      "face",
+      "m"
+    ],
+    [
+      "feri",
+      "m"
+    ],
+    [
+      "fo",
+      "lo"
+    ],
+    [
+      "ga",
+      "z"
+    ],
+    [
+      "ie",
+      "r"
+    ],
+    [
+      "lo",
+      "cu"
+    ],
+    [
+      "ma",
+      "ș"
+    ],
+    [
+      "o",
+      "b"
+    ],
+    [
+      "p",
+      "or"
+    ],
+    [
+      "ră",
+      "m"
+    ],
+    [
+      "tă",
+      "m"
+    ],
+    [
+      "un",
+      "de"
+    ],
+    [
+      "M",
+      "ai"
+    ],
+    [
+      "a",
+      "se"
+    ],
+    [
+      "al",
+      "t"
+    ],
+    [
+      "ame",
+      "ste"
+    ],
+    [
+      "an",
+      "te"
+    ],
+    [
+      "an",
+      "u"
+    ],
+    [
+      "at",
+      "unci"
+    ],
+    [
+      "co",
+      "l"
+    ],
+    [
+      "co",
+      "le"
+    ],
+    [
+      "co",
+      "re"
+    ],
+    [
+      "comb",
+      "in"
+    ],
+    [
+      "de",
+      "j"
+    ],
+    [
+      "din",
+      "tre"
+    ],
+    [
+      "du",
+      "pă"
+    ],
+    [
+      "e",
+      "d"
+    ],
+    [
+      "f",
+      "t"
+    ],
+    [
+      "ing",
+      "re"
+    ],
+    [
+      "ingre",
+      "di"
+    ],
+    [
+      "j",
+      "u"
+    ],
+    [
+      "ma",
+      "gaz"
+    ],
+    [
+      "me",
+      "le"
+    ],
+    [
+      "oa",
+      "meni"
+    ],
+    [
+      "p",
+      "ră"
+    ],
+    [
+      "p",
+      "t"
+    ],
+    [
+      "po",
+      "ți"
+    ],
+    [
+      "pră",
+      "j"
+    ],
+    [
+      "ra",
+      "m"
+    ],
+    [
+      "re",
+      "s"
+    ],
+    [
+      "re",
+      "z"
+    ],
+    [
+      "ri",
+      "a"
+    ],
+    [
+      "s",
+      "are"
+    ],
+    [
+      "s",
+      "at"
+    ],
+    [
+      "s",
+      "pu"
+    ],
+    [
+      "s",
+      "un"
+    ],
+    [
+      "st",
+      "ru"
+    ],
+    [
+      "ta",
+      "ment"
+    ],
+    [
+      "u",
+      "ră"
+    ],
+    [
+      "uri",
+      "le"
+    ],
+    [
+      "2",
+      "0"
+    ],
+    [
+      "E",
+      "u"
+    ],
+    [
+      "P",
+      "ro"
+    ],
+    [
+      "ace",
+      "ste"
+    ],
+    [
+      "al",
+      "u"
+    ],
+    [
+      "ar",
+      "an"
+    ],
+    [
+      "aș",
+      "a"
+    ],
+    [
+      "b",
+      "ani"
+    ],
+    [
+      "bi",
+      "le"
+    ],
+    [
+      "bucătă",
+      "rie"
+    ],
+    [
+      "c",
+      "lu"
+    ],
+    [
+      "c",
+      "ție"
+    ],
+    [
+      "ce",
+      "r"
+    ],
+    [
+      "dispo",
+      "zi"
+    ],
+    [
+      "en",
+      "ți"
+    ],
+    [
+      "fi",
+      "ci"
+    ],
+    [
+      "fă",
+      "ră"
+    ],
+    [
+      "in",
+      "a"
+    ],
+    [
+      "li",
+      "ci"
+    ],
+    [
+      "me",
+      "a"
+    ],
+    [
+      "men",
+      "ea"
+    ],
+    [
+      "o",
+      "th"
+    ],
+    [
+      "oa",
+      "să"
+    ],
+    [
+      "pre",
+      "ț"
+    ],
+    [
+      "pri",
+      "mi"
+    ],
+    [
+      "ram",
+      "bur"
+    ],
+    [
+      "st",
+      "fel"
+    ],
+    [
+      "ti",
+      "v"
+    ],
+    [
+      "to",
+      "ri"
+    ],
+    [
+      "tr",
+      "an"
+    ],
+    [
+      "tu",
+      "r"
+    ],
+    [
+      "u",
+      "a"
+    ],
+    [
+      "z",
+      "at"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "ști",
+      "i"
+    ],
+    [
+      "1",
+      "9"
+    ],
+    [
+      "C",
+      "re"
+    ],
+    [
+      "P",
+      "o"
+    ],
+    [
+      "a",
+      "de"
+    ],
+    [
+      "ac",
+      "hi"
+    ],
+    [
+      "ad",
+      "au"
+    ],
+    [
+      "adau",
+      "gă"
+    ],
+    [
+      "an",
+      "e"
+    ],
+    [
+      "ase",
+      "menea"
+    ],
+    [
+      "b",
+      "ună"
+    ],
+    [
+      "ca",
+      "ți"
+    ],
+    [
+      "ce",
+      "va"
+    ],
+    [
+      "con",
+      "su"
+    ],
+    [
+      "de",
+      "a"
+    ],
+    [
+      "e",
+      "s"
+    ],
+    [
+      "ea",
+      "ză"
+    ],
+    [
+      "en",
+      "i"
+    ],
+    [
+      "fa",
+      "ci"
+    ],
+    [
+      "folo",
+      "si"
+    ],
+    [
+      "g",
+      "ân"
+    ],
+    [
+      "i",
+      "a"
+    ],
+    [
+      "i",
+      "v"
+    ],
+    [
+      "in",
+      "forma"
+    ],
+    [
+      "ingredi",
+      "en"
+    ],
+    [
+      "j",
+      "o"
+    ],
+    [
+      "magaz",
+      "in"
+    ],
+    [
+      "no",
+      "u"
+    ],
+    [
+      "o",
+      "f"
+    ],
+    [
+      "o",
+      "fe"
+    ],
+    [
+      "p",
+      "at"
+    ],
+    [
+      "p",
+      "ie"
+    ],
+    [
+      "p",
+      "rie"
+    ],
+    [
+      "p",
+      "un"
+    ],
+    [
+      "po",
+      "si"
+    ],
+    [
+      "pre",
+      "s"
+    ],
+    [
+      "r",
+      "ând"
+    ],
+    [
+      "re",
+      "coman"
+    ],
+    [
+      "s",
+      "pă"
+    ],
+    [
+      "si",
+      "gu"
+    ],
+    [
+      "st",
+      "ul"
+    ],
+    [
+      "t",
+      "ine"
+    ],
+    [
+      "te",
+      "h"
+    ],
+    [
+      "uș",
+      "or"
+    ],
+    [
+      "vre",
+      "i"
+    ],
+    [
+      "î",
+      "ți"
+    ],
+    [
+      "întâ",
+      "mp"
+    ],
+    [
+      "ț",
+      "ine"
+    ],
+    [
+      "C",
+      "are"
+    ],
+    [
+      "O",
+      "ferim"
+    ],
+    [
+      "P",
+      "e"
+    ],
+    [
+      "R",
+      "e"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "poi"
+    ],
+    [
+      "achi",
+      "zi"
+    ],
+    [
+      "ali",
+      "ment"
+    ],
+    [
+      "alu",
+      "at"
+    ],
+    [
+      "apar",
+      "tament"
+    ],
+    [
+      "ave",
+      "a"
+    ],
+    [
+      "ați",
+      "a"
+    ],
+    [
+      "c",
+      "le"
+    ],
+    [
+      "c",
+      "te"
+    ],
+    [
+      "ci",
+      "ali"
+    ],
+    [
+      "co",
+      "ne"
+    ],
+    [
+      "combin",
+      "ație"
+    ],
+    [
+      "cont",
+      "in"
+    ],
+    [
+      "di",
+      "st"
+    ],
+    [
+      "en",
+      "er"
+    ],
+    [
+      "en",
+      "ții"
+    ],
+    [
+      "f",
+      "ruc"
+    ],
+    [
+      "g",
+      "he"
+    ],
+    [
+      "gra",
+      "y"
+    ],
+    [
+      "gă",
+      "m"
+    ],
+    [
+      "he",
+      "r"
+    ],
+    [
+      "imp",
+      "or"
+    ],
+    [
+      "in",
+      "clu"
+    ],
+    [
+      "in",
+      "d"
+    ],
+    [
+      "lo",
+      "c"
+    ],
+    [
+      "min",
+      "ute"
+    ],
+    [
+      "mp",
+      "lu"
+    ],
+    [
+      "n",
+      "at"
+    ],
+    [
+      "n",
+      "ul"
+    ],
+    [
+      "ni",
+      "mic"
+    ],
+    [
+      "no",
+      "ș"
+    ],
+    [
+      "noș",
+      "tri"
+    ],
+    [
+      "o",
+      "ne"
+    ],
+    [
+      "p",
+      "li"
+    ],
+    [
+      "p",
+      "lăti"
+    ],
+    [
+      "posi",
+      "bil"
+    ],
+    [
+      "pro",
+      "ie"
+    ],
+    [
+      "produ",
+      "s"
+    ],
+    [
+      "r",
+      "an"
+    ],
+    [
+      "re",
+      "ț"
+    ],
+    [
+      "ru",
+      "găm"
+    ],
+    [
+      "s",
+      "on"
+    ],
+    [
+      "st",
+      "o"
+    ],
+    [
+      "su",
+      "ri"
+    ],
+    [
+      "su",
+      "rile"
+    ],
+    [
+      "să",
+      "nă"
+    ],
+    [
+      "t",
+      "ie"
+    ],
+    [
+      "te",
+      "m"
+    ],
+    [
+      "te",
+      "ri"
+    ],
+    [
+      "tre",
+      "ce"
+    ],
+    [
+      "ve",
+      "ri"
+    ],
+    [
+      "vo",
+      "i"
+    ],
+    [
+      "ție",
+      "i"
+    ],
+    [
+      "A",
+      "ve"
+    ],
+    [
+      "A",
+      "ș"
+    ],
+    [
+      "Ace",
+      "sta"
+    ],
+    [
+      "D",
+      "or"
+    ],
+    [
+      "Dor",
+      "oth"
+    ],
+    [
+      "Doroth",
+      "y"
+    ],
+    [
+      "F",
+      "ie"
+    ],
+    [
+      "Un",
+      "de"
+    ],
+    [
+      "Vre",
+      "i"
+    ],
+    [
+      "a",
+      "casă"
+    ],
+    [
+      "a",
+      "duce"
+    ],
+    [
+      "a",
+      "ța"
+    ],
+    [
+      "ad",
+      "ă"
+    ],
+    [
+      "ave",
+      "ți"
+    ],
+    [
+      "b",
+      "ru"
+    ],
+    [
+      "bi",
+      "li"
+    ],
+    [
+      "c",
+      "ti"
+    ],
+    [
+      "c",
+      "ți"
+    ],
+    [
+      "ce",
+      "ea"
+    ],
+    [
+      "ce",
+      "n"
+    ],
+    [
+      "ci",
+      "i"
+    ],
+    [
+      "cin",
+      "ci"
+    ],
+    [
+      "clăti",
+      "te"
+    ],
+    [
+      "cumpă",
+      "ră"
+    ],
+    [
+      "d",
+      "ie"
+    ],
+    [
+      "de",
+      "s"
+    ],
+    [
+      "ex",
+      "i"
+    ],
+    [
+      "f",
+      "ul"
+    ],
+    [
+      "g",
+      "ani"
+    ],
+    [
+      "gă",
+      "si"
+    ],
+    [
+      "h",
+      "ad"
+    ],
+    [
+      "i",
+      "de"
+    ],
+    [
+      "impor",
+      "tan"
+    ],
+    [
+      "informa",
+      "ții"
+    ],
+    [
+      "k",
+      "i"
+    ],
+    [
+      "mer",
+      "ge"
+    ],
+    [
+      "ne",
+      "t"
+    ],
+    [
+      "no",
+      "stru"
+    ],
+    [
+      "o",
+      "k"
+    ],
+    [
+      "or",
+      "gani"
+    ],
+    [
+      "p",
+      "tat"
+    ],
+    [
+      "pe",
+      "re"
+    ],
+    [
+      "po",
+      "tri"
+    ],
+    [
+      "pro",
+      "gra"
+    ],
+    [
+      "proble",
+      "me"
+    ],
+    [
+      "r",
+      "ți"
+    ],
+    [
+      "ra",
+      "re"
+    ],
+    [
+      "re",
+      "ună"
+    ],
+    [
+      "ro",
+      "m"
+    ],
+    [
+      "schi",
+      "mb"
+    ],
+    [
+      "ser",
+      "vi"
+    ],
+    [
+      "su",
+      "pra"
+    ],
+    [
+      "săptămân",
+      "ă"
+    ],
+    [
+      "ta",
+      "re"
+    ],
+    [
+      "to",
+      "ar"
+    ],
+    [
+      "tri",
+      "mite"
+    ],
+    [
+      "ur",
+      "mă"
+    ],
+    [
+      "v",
+      "ine"
+    ],
+    [
+      "ve",
+      "i"
+    ],
+    [
+      "ver",
+      "si"
+    ],
+    [
+      "vo",
+      "m"
+    ],
+    [
+      "w",
+      "e"
+    ],
+    [
+      "î",
+      "l"
+    ],
+    [
+      "Ace",
+      "st"
+    ],
+    [
+      "Cre",
+      "d"
+    ],
+    [
+      "Câ",
+      "ți"
+    ],
+    [
+      "Fie",
+      "care"
+    ],
+    [
+      "M",
+      "i"
+    ],
+    [
+      "T",
+      "he"
+    ],
+    [
+      "V",
+      "om"
+    ],
+    [
+      "a",
+      "du"
+    ],
+    [
+      "ac",
+      "or"
+    ],
+    [
+      "ac",
+      "ti"
+    ],
+    [
+      "aj",
+      "un"
+    ],
+    [
+      "ali",
+      "z"
+    ],
+    [
+      "ameste",
+      "că"
+    ],
+    [
+      "au",
+      "a"
+    ],
+    [
+      "b",
+      "li"
+    ],
+    [
+      "bi",
+      "lă"
+    ],
+    [
+      "c",
+      "k"
+    ],
+    [
+      "cone",
+      "c"
+    ],
+    [
+      "cur",
+      "s"
+    ],
+    [
+      "e",
+      "fici"
+    ],
+    [
+      "f",
+      "ac"
+    ],
+    [
+      "f",
+      "in"
+    ],
+    [
+      "f",
+      "rom"
+    ],
+    [
+      "f",
+      "ur"
+    ],
+    [
+      "fri",
+      "gi"
+    ],
+    [
+      "frigi",
+      "der"
+    ],
+    [
+      "g",
+      "aran"
+    ],
+    [
+      "g",
+      "ro"
+    ],
+    [
+      "g",
+      "ru"
+    ],
+    [
+      "g",
+      "ră"
+    ],
+    [
+      "gi",
+      "i"
+    ],
+    [
+      "gre",
+      "u"
+    ],
+    [
+      "h",
+      "ă"
+    ],
+    [
+      "i",
+      "s"
+    ],
+    [
+      "in",
+      "di"
+    ],
+    [
+      "inte",
+      "r"
+    ],
+    [
+      "ki",
+      "lo"
+    ],
+    [
+      "l",
+      "ie"
+    ],
+    [
+      "l",
+      "in"
+    ],
+    [
+      "l",
+      "ine"
+    ],
+    [
+      "l",
+      "un"
+    ],
+    [
+      "lu",
+      "ri"
+    ],
+    [
+      "me",
+      "ște"
+    ],
+    [
+      "mi",
+      "ci"
+    ],
+    [
+      "mo",
+      "de"
+    ],
+    [
+      "o",
+      "bi"
+    ],
+    [
+      "ori",
+      "ce"
+    ],
+    [
+      "p",
+      "lă"
+    ],
+    [
+      "pla",
+      "n"
+    ],
+    [
+      "potri",
+      "vi"
+    ],
+    [
+      "pre",
+      "z"
+    ],
+    [
+      "pro",
+      "vo"
+    ],
+    [
+      "prăj",
+      "i"
+    ],
+    [
+      "ra",
+      "te"
+    ],
+    [
+      "re",
+      "duce"
+    ],
+    [
+      "s",
+      "pi"
+    ],
+    [
+      "si",
+      "ste"
+    ],
+    [
+      "spu",
+      "i"
+    ],
+    [
+      "st",
+      "at"
+    ],
+    [
+      "stu",
+      "den"
+    ],
+    [
+      "su",
+      "b"
+    ],
+    [
+      "su",
+      "s"
+    ],
+    [
+      "te",
+      "ază"
+    ],
+    [
+      "ter",
+      "min"
+    ],
+    [
+      "ti",
+      "li"
+    ],
+    [
+      "timp",
+      "ul"
+    ],
+    [
+      "tor",
+      "ul"
+    ],
+    [
+      "un",
+      "ele"
+    ],
+    [
+      "ven",
+      "i"
+    ],
+    [
+      "veri",
+      "fi"
+    ],
+    [
+      "z",
+      "ut"
+    ],
+    [
+      "împ",
+      "reună"
+    ],
+    [
+      "înce",
+      "pe"
+    ],
+    [
+      "înce",
+      "pu"
+    ],
+    [
+      "3",
+      "0"
+    ],
+    [
+      "A",
+      "t"
+    ],
+    [
+      "At",
+      "unci"
+    ],
+    [
+      "Ave",
+      "m"
+    ],
+    [
+      "C",
+      "ine"
+    ],
+    [
+      "D",
+      "in"
+    ],
+    [
+      "L",
+      "i"
+    ],
+    [
+      "M",
+      "ă"
+    ],
+    [
+      "N",
+      "e"
+    ],
+    [
+      "S",
+      "pe"
+    ],
+    [
+      "S",
+      "unt"
+    ],
+    [
+      "a",
+      "stfel"
+    ],
+    [
+      "a",
+      "ște"
+    ],
+    [
+      "ac",
+      "he"
+    ],
+    [
+      "ai",
+      "ci"
+    ],
+    [
+      "aju",
+      "ta"
+    ],
+    [
+      "aju",
+      "tă"
+    ],
+    [
+      "an",
+      "ul"
+    ],
+    [
+      "anu",
+      "mite"
+    ],
+    [
+      "ar",
+      "tă"
+    ],
+    [
+      "as",
+      "că"
+    ],
+    [
+      "at",
+      "ul"
+    ],
+    [
+      "at",
+      "â"
+    ],
+    [
+      "b",
+      "al"
+    ],
+    [
+      "b",
+      "an"
+    ],
+    [
+      "b",
+      "ar"
+    ],
+    [
+      "c",
+      "țion"
+    ],
+    [
+      "ca",
+      "te"
+    ],
+    [
+      "cal",
+      "cul"
+    ],
+    [
+      "cu",
+      "tă"
+    ],
+    [
+      "cur",
+      "tează"
+    ],
+    [
+      "că",
+      "l"
+    ],
+    [
+      "că",
+      "lă"
+    ],
+    [
+      "căl",
+      "du"
+    ],
+    [
+      "d",
+      "or"
+    ],
+    [
+      "dat",
+      "a"
+    ],
+    [
+      "de",
+      "schi"
+    ],
+    [
+      "de",
+      "spre"
+    ],
+    [
+      "dej",
+      "a"
+    ],
+    [
+      "di",
+      "ge"
+    ],
+    [
+      "dispozi",
+      "tiv"
+    ],
+    [
+      "do",
+      "ri"
+    ],
+    [
+      "e",
+      "i"
+    ],
+    [
+      "e",
+      "li"
+    ],
+    [
+      "exi",
+      "stă"
+    ],
+    [
+      "face",
+      "ți"
+    ],
+    [
+      "g",
+      "ul"
+    ],
+    [
+      "g",
+      "ur"
+    ],
+    [
+      "ghe",
+      "ț"
+    ],
+    [
+      "gă",
+      "ti"
+    ],
+    [
+      "it",
+      "h"
+    ],
+    [
+      "l",
+      "ar"
+    ],
+    [
+      "l",
+      "ul"
+    ],
+    [
+      "l",
+      "uni"
+    ],
+    [
+      "la",
+      "să"
+    ],
+    [
+      "lap",
+      "te"
+    ],
+    [
+      "lap",
+      "tele"
+    ],
+    [
+      "lu",
+      "a"
+    ],
+    [
+      "lu",
+      "i"
+    ],
+    [
+      "lu",
+      "mea"
+    ],
+    [
+      "me",
+      "tri"
+    ],
+    [
+      "mul",
+      "ți"
+    ],
+    [
+      "mă",
+      "su"
+    ],
+    [
+      "n",
+      "t"
+    ],
+    [
+      "ne",
+      "ces"
+    ],
+    [
+      "ni",
+      "ve"
+    ],
+    [
+      "nu",
+      "mește"
+    ],
+    [
+      "nu",
+      "tri"
+    ],
+    [
+      "o",
+      "i"
+    ],
+    [
+      "o",
+      "p"
+    ],
+    [
+      "o",
+      "re"
+    ],
+    [
+      "oa",
+      "rea"
+    ],
+    [
+      "on",
+      "line"
+    ],
+    [
+      "or",
+      "aș"
+    ],
+    [
+      "or",
+      "ă"
+    ],
+    [
+      "p",
+      "are"
+    ],
+    [
+      "p",
+      "ul"
+    ],
+    [
+      "parte",
+      "a"
+    ],
+    [
+      "pat",
+      "ru"
+    ],
+    [
+      "pla",
+      "ce"
+    ],
+    [
+      "pre",
+      "a"
+    ],
+    [
+      "pre",
+      "fe"
+    ],
+    [
+      "pres",
+      "curtează"
+    ],
+    [
+      "pri",
+      "ma"
+    ],
+    [
+      "prie",
+      "te"
+    ],
+    [
+      "proble",
+      "mă"
+    ],
+    [
+      "produ",
+      "sul"
+    ],
+    [
+      "r",
+      "y"
+    ],
+    [
+      "ra",
+      "pi"
+    ],
+    [
+      "rambur",
+      "sare"
+    ],
+    [
+      "re",
+      "sa"
+    ],
+    [
+      "recoman",
+      "dă"
+    ],
+    [
+      "rez",
+      "ul"
+    ],
+    [
+      "rețe",
+      "tă"
+    ],
+    [
+      "si",
+      "m"
+    ],
+    [
+      "so",
+      "lu"
+    ],
+    [
+      "spă",
+      "lat"
+    ],
+    [
+      "t",
+      "ali"
+    ],
+    [
+      "ta",
+      "le"
+    ],
+    [
+      "ta",
+      "x"
+    ],
+    [
+      "tele",
+      "fo"
+    ],
+    [
+      "th",
+      "at"
+    ],
+    [
+      "the",
+      "y"
+    ],
+    [
+      "to",
+      "ată"
+    ],
+    [
+      "tre",
+      "cut"
+    ],
+    [
+      "u",
+      "tili"
+    ],
+    [
+      "un",
+      "ui"
+    ],
+    [
+      "v",
+      "in"
+    ],
+    [
+      "vede",
+      "a"
+    ],
+    [
+      "vi",
+      "zi"
+    ],
+    [
+      "vre",
+      "au"
+    ],
+    [
+      "vă",
+      "zut"
+    ],
+    [
+      "w",
+      "ith"
+    ],
+    [
+      "z",
+      "ează"
+    ],
+    [
+      "za",
+      "hă"
+    ],
+    [
+      "în",
+      "să"
+    ],
+    [
+      "între",
+      "b"
+    ],
+    [
+      "ții",
+      "le"
+    ],
+    [
+      "1",
+      "2"
+    ],
+    [
+      "A",
+      "i"
+    ],
+    [
+      "A",
+      "poi"
+    ],
+    [
+      "C",
+      "ur"
+    ],
+    [
+      "D",
+      "ori"
+    ],
+    [
+      "D",
+      "u"
+    ],
+    [
+      "Dori",
+      "ți"
+    ],
+    [
+      "I",
+      "ar"
+    ],
+    [
+      "I",
+      "n"
+    ],
+    [
+      "S",
+      "tu"
+    ],
+    [
+      "S",
+      "u"
+    ],
+    [
+      "S",
+      "un"
+    ],
+    [
+      "Spe",
+      "ciali"
+    ],
+    [
+      "Speciali",
+      "știi"
+    ],
+    [
+      "U",
+      "ni"
+    ],
+    [
+      "V",
+      "oi"
+    ],
+    [
+      "a",
+      "da"
+    ],
+    [
+      "a",
+      "face"
+    ],
+    [
+      "a",
+      "rie"
+    ],
+    [
+      "a",
+      "sigu"
+    ],
+    [
+      "ac",
+      "tu"
+    ],
+    [
+      "ace",
+      "l"
+    ],
+    [
+      "acor",
+      "d"
+    ],
+    [
+      "ad",
+      "resa"
+    ],
+    [
+      "af",
+      "ară"
+    ],
+    [
+      "ai",
+      "a"
+    ],
+    [
+      "al",
+      "tă"
+    ],
+    [
+      "am",
+      "ent"
+    ],
+    [
+      "an",
+      "ti"
+    ],
+    [
+      "an",
+      "ță"
+    ],
+    [
+      "ar",
+      "am"
+    ],
+    [
+      "ar",
+      "d"
+    ],
+    [
+      "arti",
+      "col"
+    ],
+    [
+      "arti",
+      "cole"
+    ],
+    [
+      "atâ",
+      "t"
+    ],
+    [
+      "b",
+      "un"
+    ],
+    [
+      "b",
+      "une"
+    ],
+    [
+      "bil",
+      "ier"
+    ],
+    [
+      "c",
+      "h"
+    ],
+    [
+      "c",
+      "ie"
+    ],
+    [
+      "c",
+      "ine"
+    ],
+    [
+      "c",
+      "tri"
+    ],
+    [
+      "c",
+      "tu"
+    ],
+    [
+      "ca",
+      "li"
+    ],
+    [
+      "ca",
+      "z"
+    ],
+    [
+      "cal",
+      "d"
+    ],
+    [
+      "car",
+      "ne"
+    ],
+    [
+      "cli",
+      "c"
+    ],
+    [
+      "co",
+      "pi"
+    ],
+    [
+      "contin",
+      "u"
+    ],
+    [
+      "core",
+      "ct"
+    ],
+    [
+      "cu",
+      "p"
+    ],
+    [
+      "cumpă",
+      "r"
+    ],
+    [
+      "cur",
+      "sul"
+    ],
+    [
+      "d",
+      "are"
+    ],
+    [
+      "d",
+      "re"
+    ],
+    [
+      "da",
+      "te"
+    ],
+    [
+      "de",
+      "ci"
+    ],
+    [
+      "de",
+      "lici"
+    ],
+    [
+      "de",
+      "tali"
+    ],
+    [
+      "de",
+      "z"
+    ],
+    [
+      "dej",
+      "un"
+    ],
+    [
+      "di",
+      "fi"
+    ],
+    [
+      "di",
+      "mine"
+    ],
+    [
+      "dori",
+      "ți"
+    ],
+    [
+      "e",
+      "chi"
+    ],
+    [
+      "ele",
+      "ctri"
+    ],
+    [
+      "f",
+      "ar"
+    ],
+    [
+      "fruc",
+      "te"
+    ],
+    [
+      "ft",
+      "w"
+    ],
+    [
+      "ftw",
+      "are"
+    ],
+    [
+      "fun",
+      "cție"
+    ],
+    [
+      "g",
+      "al"
+    ],
+    [
+      "g",
+      "en"
+    ],
+    [
+      "g",
+      "o"
+    ],
+    [
+      "g",
+      "rat"
+    ],
+    [
+      "grat",
+      "ui"
+    ],
+    [
+      "gân",
+      "di"
+    ],
+    [
+      "i",
+      "st"
+    ],
+    [
+      "indi",
+      "vi"
+    ],
+    [
+      "indivi",
+      "du"
+    ],
+    [
+      "ingredien",
+      "tele"
+    ],
+    [
+      "kilo",
+      "gra"
+    ],
+    [
+      "l",
+      "l"
+    ],
+    [
+      "l",
+      "ni"
+    ],
+    [
+      "li",
+      "i"
+    ],
+    [
+      "lo",
+      "ok"
+    ],
+    [
+      "m",
+      "on"
+    ],
+    [
+      "mai",
+      "l"
+    ],
+    [
+      "me",
+      "u"
+    ],
+    [
+      "min",
+      "țele"
+    ],
+    [
+      "mo",
+      "bilier"
+    ],
+    [
+      "mo",
+      "difi"
+    ],
+    [
+      "mo",
+      "ment"
+    ],
+    [
+      "mo",
+      "net"
+    ],
+    [
+      "mode",
+      "l"
+    ],
+    [
+      "monet",
+      "ară"
+    ],
+    [
+      "mpă",
+      "rți"
+    ],
+    [
+      "mul",
+      "ui"
+    ],
+    [
+      "mă",
+      "tate"
+    ],
+    [
+      "n",
+      "or"
+    ],
+    [
+      "nu",
+      "mai"
+    ],
+    [
+      "o",
+      "dată"
+    ],
+    [
+      "o",
+      "feri"
+    ],
+    [
+      "oare",
+      "ce"
+    ],
+    [
+      "obi",
+      "cei"
+    ],
+    [
+      "ofe",
+      "ră"
+    ],
+    [
+      "pa",
+      "ci"
+    ],
+    [
+      "par",
+      "ti"
+    ],
+    [
+      "per",
+      "mite"
+    ],
+    [
+      "per",
+      "so"
+    ],
+    [
+      "per",
+      "son"
+    ],
+    [
+      "pli",
+      "ment"
+    ],
+    [
+      "po",
+      "n"
+    ],
+    [
+      "pre",
+      "par"
+    ],
+    [
+      "prez",
+      "ent"
+    ],
+    [
+      "pro",
+      "ces"
+    ],
+    [
+      "pro",
+      "pri"
+    ],
+    [
+      "produ",
+      "sele"
+    ],
+    [
+      "r",
+      "oa"
+    ],
+    [
+      "re",
+      "st"
+    ],
+    [
+      "re",
+      "ze"
+    ],
+    [
+      "reț",
+      "ea"
+    ],
+    [
+      "s",
+      "aram"
+    ],
+    [
+      "s",
+      "ați"
+    ],
+    [
+      "s",
+      "fe"
+    ],
+    [
+      "s",
+      "ing"
+    ],
+    [
+      "se",
+      "a"
+    ],
+    [
+      "se",
+      "cre"
+    ],
+    [
+      "servi",
+      "ci"
+    ],
+    [
+      "si",
+      "gur"
+    ],
+    [
+      "so",
+      "ftware"
+    ],
+    [
+      "sp",
+      "ați"
+    ],
+    [
+      "sp",
+      "or"
+    ],
+    [
+      "spe",
+      "ci"
+    ],
+    [
+      "st",
+      "ră"
+    ],
+    [
+      "sti",
+      "c"
+    ],
+    [
+      "su",
+      "ma"
+    ],
+    [
+      "su",
+      "pliment"
+    ],
+    [
+      "su",
+      "r"
+    ],
+    [
+      "sănă",
+      "t"
+    ],
+    [
+      "săptămân",
+      "i"
+    ],
+    [
+      "te",
+      "n"
+    ],
+    [
+      "te",
+      "ți"
+    ],
+    [
+      "ti",
+      "t"
+    ],
+    [
+      "to",
+      "tul"
+    ],
+    [
+      "tu",
+      "ra"
+    ],
+    [
+      "tu",
+      "rile"
+    ],
+    [
+      "u",
+      "mi"
+    ],
+    [
+      "ug",
+      "h"
+    ],
+    [
+      "ul",
+      "ti"
+    ],
+    [
+      "une",
+      "i"
+    ],
+    [
+      "v",
+      "ani"
+    ],
+    [
+      "v",
+      "ara"
+    ],
+    [
+      "va",
+      "can"
+    ],
+    [
+      "va",
+      "ri"
+    ],
+    [
+      "z",
+      "area"
+    ],
+    [
+      "ze",
+      "ce"
+    ],
+    [
+      "Î",
+      "mi"
+    ],
+    [
+      "â",
+      "r"
+    ],
+    [
+      "î",
+      "i"
+    ],
+    [
+      "î",
+      "mi"
+    ],
+    [
+      "î",
+      "mpărți"
+    ],
+    [
+      "î",
+      "și"
+    ],
+    [
+      "în",
+      "gheț"
+    ],
+    [
+      "în",
+      "locu"
+    ],
+    [
+      "în",
+      "vă"
+    ],
+    [
+      "înce",
+      "r"
+    ],
+    [
+      "Ș",
+      "i"
+    ],
+    [
+      "țin",
+      "ut"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "4"
+    ],
+    [
+      "20",
+      "19"
+    ],
+    [
+      "A",
+      "stfel"
+    ],
+    [
+      "A",
+      "unt"
+    ],
+    [
+      "Ace",
+      "ste"
+    ],
+    [
+      "C",
+      "o"
+    ],
+    [
+      "Cur",
+      "surile"
+    ],
+    [
+      "Câ",
+      "t"
+    ],
+    [
+      "Du",
+      "pă"
+    ],
+    [
+      "E",
+      "m"
+    ],
+    [
+      "E",
+      "xi"
+    ],
+    [
+      "Exi",
+      "stă"
+    ],
+    [
+      "H",
+      "en"
+    ],
+    [
+      "Hen",
+      "ry"
+    ],
+    [
+      "Nu",
+      "mele"
+    ],
+    [
+      "P",
+      "er"
+    ],
+    [
+      "Po",
+      "t"
+    ],
+    [
+      "Pro",
+      "du"
+    ],
+    [
+      "Pute",
+      "m"
+    ],
+    [
+      "R",
+      "o"
+    ],
+    [
+      "Ro",
+      "mân"
+    ],
+    [
+      "S",
+      "ă"
+    ],
+    [
+      "Stu",
+      "den"
+    ],
+    [
+      "Studen",
+      "ții"
+    ],
+    [
+      "To",
+      "to"
+    ],
+    [
+      "U",
+      "l"
+    ],
+    [
+      "Un",
+      "cle"
+    ],
+    [
+      "Uni",
+      "tatea"
+    ],
+    [
+      "V",
+      "a"
+    ],
+    [
+      "V",
+      "e"
+    ],
+    [
+      "a",
+      "er"
+    ],
+    [
+      "a",
+      "fe"
+    ],
+    [
+      "a",
+      "pe"
+    ],
+    [
+      "a",
+      "pro"
+    ],
+    [
+      "a",
+      "ri"
+    ],
+    [
+      "ac",
+      "ce"
+    ],
+    [
+      "ace",
+      "sta"
+    ],
+    [
+      "al",
+      "l"
+    ],
+    [
+      "al",
+      "ul"
+    ],
+    [
+      "ale",
+      "s"
+    ],
+    [
+      "ali",
+      "mente"
+    ],
+    [
+      "ali",
+      "tate"
+    ],
+    [
+      "an",
+      "ali"
+    ],
+    [
+      "an",
+      "ele"
+    ],
+    [
+      "ap",
+      "a"
+    ],
+    [
+      "ap",
+      "li"
+    ],
+    [
+      "ar",
+      "o"
+    ],
+    [
+      "articol",
+      "ul"
+    ],
+    [
+      "au",
+      "r"
+    ],
+    [
+      "av",
+      "ut"
+    ],
+    [
+      "aș",
+      "e"
+    ],
+    [
+      "ați",
+      "i"
+    ],
+    [
+      "ben",
+      "efici"
+    ],
+    [
+      "bo",
+      "g"
+    ],
+    [
+      "c",
+      "or"
+    ],
+    [
+      "c",
+      "un"
+    ],
+    [
+      "ca",
+      "do"
+    ],
+    [
+      "came",
+      "re"
+    ],
+    [
+      "care",
+      "a"
+    ],
+    [
+      "chi",
+      "ria"
+    ],
+    [
+      "ci",
+      "o"
+    ],
+    [
+      "ci",
+      "p"
+    ],
+    [
+      "cli",
+      "enți"
+    ],
+    [
+      "cli",
+      "enții"
+    ],
+    [
+      "co",
+      "m"
+    ],
+    [
+      "comp",
+      "en"
+    ],
+    [
+      "comp",
+      "le"
+    ],
+    [
+      "con",
+      "di"
+    ],
+    [
+      "con",
+      "ta"
+    ],
+    [
+      "continu",
+      "are"
+    ],
+    [
+      "cre",
+      "mă"
+    ],
+    [
+      "cre",
+      "ște"
+    ],
+    [
+      "cu",
+      "ri"
+    ],
+    [
+      "cu",
+      "ră"
+    ],
+    [
+      "cumpără",
+      "turi"
+    ],
+    [
+      "cup",
+      "tor"
+    ],
+    [
+      "că",
+      "m"
+    ],
+    [
+      "că",
+      "ru"
+    ],
+    [
+      "de",
+      "cât"
+    ],
+    [
+      "de",
+      "pă"
+    ],
+    [
+      "delici",
+      "oasă"
+    ],
+    [
+      "dispozitiv",
+      "ul"
+    ],
+    [
+      "dor",
+      "mi"
+    ],
+    [
+      "e",
+      "di"
+    ],
+    [
+      "e",
+      "fe"
+    ],
+    [
+      "e",
+      "l"
+    ],
+    [
+      "e",
+      "sti"
+    ],
+    [
+      "e",
+      "ver"
+    ],
+    [
+      "eu",
+      "ro"
+    ],
+    [
+      "f",
+      "lu"
+    ],
+    [
+      "f",
+      "ra"
+    ],
+    [
+      "f",
+      "ru"
+    ],
+    [
+      "fi",
+      "i"
+    ],
+    [
+      "fi",
+      "r"
+    ],
+    [
+      "fo",
+      "to"
+    ],
+    [
+      "g",
+      "aj"
+    ],
+    [
+      "g",
+      "in"
+    ],
+    [
+      "g",
+      "r"
+    ],
+    [
+      "g",
+      "ri"
+    ],
+    [
+      "garan",
+      "ție"
+    ],
+    [
+      "gra",
+      "s"
+    ],
+    [
+      "i",
+      "ul"
+    ],
+    [
+      "ie",
+      "ft"
+    ],
+    [
+      "importan",
+      "t"
+    ],
+    [
+      "in",
+      "vi"
+    ],
+    [
+      "ingredien",
+      "te"
+    ],
+    [
+      "ini",
+      "i"
+    ],
+    [
+      "inte",
+      "res"
+    ],
+    [
+      "it",
+      "or"
+    ],
+    [
+      "ju",
+      "mătate"
+    ],
+    [
+      "l",
+      "ini"
+    ],
+    [
+      "l",
+      "y"
+    ],
+    [
+      "l",
+      "zi"
+    ],
+    [
+      "la",
+      "l"
+    ],
+    [
+      "la",
+      "rea"
+    ],
+    [
+      "le",
+      "d"
+    ],
+    [
+      "li",
+      "p"
+    ],
+    [
+      "li",
+      "t"
+    ],
+    [
+      "lo",
+      "n"
+    ],
+    [
+      "lon",
+      "g"
+    ],
+    [
+      "look",
+      "ed"
+    ],
+    [
+      "luc",
+      "ră"
+    ],
+    [
+      "ma",
+      "s"
+    ],
+    [
+      "ma",
+      "ți"
+    ],
+    [
+      "mar",
+      "tie"
+    ],
+    [
+      "mat",
+      "iv"
+    ],
+    [
+      "maș",
+      "ină"
+    ],
+    [
+      "me",
+      "re"
+    ],
+    [
+      "men",
+      "tele"
+    ],
+    [
+      "mi",
+      "cul"
+    ],
+    [
+      "mi",
+      "g"
+    ],
+    [
+      "mo",
+      "d"
+    ],
+    [
+      "mu",
+      "ră"
+    ],
+    [
+      "mul",
+      "ț"
+    ],
+    [
+      "mulț",
+      "umi"
+    ],
+    [
+      "n",
+      "ați"
+    ],
+    [
+      "ni",
+      "că"
+    ],
+    [
+      "o",
+      "ară"
+    ],
+    [
+      "o",
+      "u"
+    ],
+    [
+      "oa",
+      "le"
+    ],
+    [
+      "oameni",
+      "lor"
+    ],
+    [
+      "on",
+      "ul"
+    ],
+    [
+      "or",
+      "a"
+    ],
+    [
+      "or",
+      "ul"
+    ],
+    [
+      "ori",
+      "i"
+    ],
+    [
+      "p",
+      "en"
+    ],
+    [
+      "p",
+      "le"
+    ],
+    [
+      "p",
+      "ta"
+    ],
+    [
+      "pe",
+      "trece"
+    ],
+    [
+      "pro",
+      "te"
+    ],
+    [
+      "produ",
+      "se"
+    ],
+    [
+      "proie",
+      "ct"
+    ],
+    [
+      "pă",
+      "t"
+    ],
+    [
+      "re",
+      "ce"
+    ],
+    [
+      "re",
+      "compen"
+    ],
+    [
+      "re",
+      "du"
+    ],
+    [
+      "re",
+      "tur"
+    ],
+    [
+      "rea",
+      "ză"
+    ],
+    [
+      "reze",
+      "r"
+    ],
+    [
+      "rând",
+      "ul"
+    ],
+    [
+      "ră",
+      "mân"
+    ],
+    [
+      "ră",
+      "u"
+    ],
+    [
+      "s",
+      "al"
+    ],
+    [
+      "s",
+      "area"
+    ],
+    [
+      "s",
+      "co"
+    ],
+    [
+      "s",
+      "cu"
+    ],
+    [
+      "s",
+      "he"
+    ],
+    [
+      "sc",
+      "ri"
+    ],
+    [
+      "se",
+      "m"
+    ],
+    [
+      "si",
+      "de"
+    ],
+    [
+      "si",
+      "mplu"
+    ],
+    [
+      "si",
+      "te"
+    ],
+    [
+      "spu",
+      "s"
+    ],
+    [
+      "st",
+      "rat"
+    ],
+    [
+      "st",
+      "ruc"
+    ],
+    [
+      "ste",
+      "le"
+    ],
+    [
+      "su",
+      "tă"
+    ],
+    [
+      "să",
+      "r"
+    ],
+    [
+      "t",
+      "ar"
+    ],
+    [
+      "t",
+      "ată"
+    ],
+    [
+      "t",
+      "in"
+    ],
+    [
+      "te",
+      "l"
+    ],
+    [
+      "teh",
+      "nici"
+    ],
+    [
+      "ti",
+      "ve"
+    ],
+    [
+      "tă",
+      "ții"
+    ],
+    [
+      "u",
+      "ra"
+    ],
+    [
+      "ug",
+      "ră"
+    ],
+    [
+      "ul",
+      "d"
+    ],
+    [
+      "un",
+      "ea"
+    ],
+    [
+      "un",
+      "ul"
+    ],
+    [
+      "un",
+      "ț"
+    ],
+    [
+      "uri",
+      "i"
+    ],
+    [
+      "v",
+      "ân"
+    ],
+    [
+      "vede",
+      "ți"
+    ],
+    [
+      "ven",
+      "it"
+    ],
+    [
+      "vo",
+      "lu"
+    ],
+    [
+      "vor",
+      "bi"
+    ],
+    [
+      "w",
+      "a"
+    ],
+    [
+      "w",
+      "hi"
+    ],
+    [
+      "z",
+      "ugră"
+    ],
+    [
+      "ze",
+      "ci"
+    ],
+    [
+      "zile",
+      "i"
+    ],
+    [
+      "â",
+      "ine"
+    ],
+    [
+      "â",
+      "ne"
+    ],
+    [
+      "împărți",
+      "m"
+    ],
+    [
+      "în",
+      "c"
+    ],
+    [
+      "începu",
+      "t"
+    ],
+    [
+      "încă",
+      "lzi"
+    ],
+    [
+      "îngheț",
+      "ată"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "ă",
+      "m"
+    ],
+    [
+      "ș",
+      "e"
+    ],
+    [
+      "ț",
+      "ara"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "1",
+      "5"
+    ],
+    [
+      "9",
+      "8"
+    ],
+    [
+      "A",
+      "par"
+    ],
+    [
+      "A",
+      "pă"
+    ],
+    [
+      "A",
+      "sigu"
+    ],
+    [
+      "A",
+      "u"
+    ],
+    [
+      "A",
+      "ște"
+    ],
+    [
+      "A",
+      "ți"
+    ],
+    [
+      "Ace",
+      "astă"
+    ],
+    [
+      "Asigu",
+      "rați"
+    ],
+    [
+      "B",
+      "u"
+    ],
+    [
+      "C",
+      "on"
+    ],
+    [
+      "D",
+      "ună"
+    ],
+    [
+      "E",
+      "i"
+    ],
+    [
+      "G",
+      "aran"
+    ],
+    [
+      "Garan",
+      "ția"
+    ],
+    [
+      "N",
+      "o"
+    ],
+    [
+      "P",
+      "reț"
+    ],
+    [
+      "P",
+      "rin"
+    ],
+    [
+      "Preț",
+      "ul"
+    ],
+    [
+      "Român",
+      "ia"
+    ],
+    [
+      "T",
+      "oate"
+    ],
+    [
+      "Ve",
+      "ți"
+    ],
+    [
+      "a",
+      "bil"
+    ],
+    [
+      "a",
+      "mi"
+    ],
+    [
+      "a",
+      "po"
+    ],
+    [
+      "a",
+      "vi"
+    ],
+    [
+      "a",
+      "ță"
+    ],
+    [
+      "ac",
+      "ces"
+    ],
+    [
+      "aco",
+      "peri"
+    ],
+    [
+      "acti",
+      "va"
+    ],
+    [
+      "acti",
+      "vi"
+    ],
+    [
+      "ade",
+      "vă"
+    ],
+    [
+      "adu",
+      "c"
+    ],
+    [
+      "adă",
+      "u"
+    ],
+    [
+      "adă",
+      "ug"
+    ],
+    [
+      "adău",
+      "ga"
+    ],
+    [
+      "aface",
+      "ri"
+    ],
+    [
+      "afe",
+      "cți"
+    ],
+    [
+      "aliment",
+      "ația"
+    ],
+    [
+      "am",
+      "en"
+    ],
+    [
+      "an",
+      "ă"
+    ],
+    [
+      "apartament",
+      "ul"
+    ],
+    [
+      "apo",
+      "me"
+    ],
+    [
+      "apro",
+      "xi"
+    ],
+    [
+      "aproxi",
+      "mativ"
+    ],
+    [
+      "ar",
+      "t"
+    ],
+    [
+      "at",
+      "a"
+    ],
+    [
+      "at",
+      "or"
+    ],
+    [
+      "at",
+      "ori"
+    ],
+    [
+      "b",
+      "la"
+    ],
+    [
+      "b",
+      "or"
+    ],
+    [
+      "b",
+      "y"
+    ],
+    [
+      "bal",
+      "con"
+    ],
+    [
+      "bani",
+      "i"
+    ],
+    [
+      "bo",
+      "l"
+    ],
+    [
+      "bog",
+      "ate"
+    ],
+    [
+      "bru",
+      "arie"
+    ],
+    [
+      "bu",
+      "cu"
+    ],
+    [
+      "bu",
+      "i"
+    ],
+    [
+      "c",
+      "ată"
+    ],
+    [
+      "c",
+      "la"
+    ],
+    [
+      "c",
+      "lar"
+    ],
+    [
+      "c",
+      "lo"
+    ],
+    [
+      "c",
+      "ro"
+    ],
+    [
+      "c",
+      "to"
+    ],
+    [
+      "ca",
+      "d"
+    ],
+    [
+      "ca",
+      "fe"
+    ],
+    [
+      "ca",
+      "le"
+    ],
+    [
+      "ca",
+      "ni"
+    ],
+    [
+      "ca",
+      "p"
+    ],
+    [
+      "ca",
+      "u"
+    ],
+    [
+      "came",
+      "ră"
+    ],
+    [
+      "chi",
+      "tan"
+    ],
+    [
+      "co",
+      "d"
+    ],
+    [
+      "co",
+      "uld"
+    ],
+    [
+      "co",
+      "vor"
+    ],
+    [
+      "con",
+      "for"
+    ],
+    [
+      "con",
+      "țin"
+    ],
+    [
+      "copi",
+      "i"
+    ],
+    [
+      "core",
+      "spun"
+    ],
+    [
+      "cre",
+      "d"
+    ],
+    [
+      "crește",
+      "re"
+    ],
+    [
+      "cumpă",
+      "rat"
+    ],
+    [
+      "cumpă",
+      "rați"
+    ],
+    [
+      "cun",
+      "o"
+    ],
+    [
+      "cur",
+      "suri"
+    ],
+    [
+      "câ",
+      "ști"
+    ],
+    [
+      "călă",
+      "to"
+    ],
+    [
+      "călăto",
+      "rie"
+    ],
+    [
+      "căru",
+      "i"
+    ],
+    [
+      "da",
+      "le"
+    ],
+    [
+      "de",
+      "stul"
+    ],
+    [
+      "dea",
+      "una"
+    ],
+    [
+      "dez",
+      "vo"
+    ],
+    [
+      "dezvo",
+      "l"
+    ],
+    [
+      "di",
+      "feri"
+    ],
+    [
+      "di",
+      "men"
+    ],
+    [
+      "di",
+      "u"
+    ],
+    [
+      "dimen",
+      "si"
+    ],
+    [
+      "dimine",
+      "ața"
+    ],
+    [
+      "din",
+      "tr"
+    ],
+    [
+      "dispozi",
+      "tive"
+    ],
+    [
+      "dist",
+      "ri"
+    ],
+    [
+      "do",
+      "i"
+    ],
+    [
+      "do",
+      "or"
+    ],
+    [
+      "do",
+      "v"
+    ],
+    [
+      "dov",
+      "le"
+    ],
+    [
+      "dovle",
+      "cei"
+    ],
+    [
+      "du",
+      "re"
+    ],
+    [
+      "du",
+      "ri"
+    ],
+    [
+      "e",
+      "vi"
+    ],
+    [
+      "e",
+      "volu"
+    ],
+    [
+      "ea",
+      "scă"
+    ],
+    [
+      "eli",
+      "gi"
+    ],
+    [
+      "en",
+      "g"
+    ],
+    [
+      "eng",
+      "le"
+    ],
+    [
+      "engle",
+      "ză"
+    ],
+    [
+      "es",
+      "enți"
+    ],
+    [
+      "ever",
+      "y"
+    ],
+    [
+      "ex",
+      "peri"
+    ],
+    [
+      "ex",
+      "tra"
+    ],
+    [
+      "f",
+      "le"
+    ],
+    [
+      "f",
+      "lo"
+    ],
+    [
+      "f",
+      "u"
+    ],
+    [
+      "fa",
+      "că"
+    ],
+    [
+      "fa",
+      "mi"
+    ],
+    [
+      "fa",
+      "ța"
+    ],
+    [
+      "fe",
+      "bruarie"
+    ],
+    [
+      "fe",
+      "rea"
+    ],
+    [
+      "fe",
+      "s"
+    ],
+    [
+      "ferea",
+      "stră"
+    ],
+    [
+      "fi",
+      "cat"
+    ],
+    [
+      "fie",
+      "cărui"
+    ],
+    [
+      "fin",
+      "al"
+    ],
+    [
+      "fo",
+      "c"
+    ],
+    [
+      "fra",
+      "ge"
+    ],
+    [
+      "fun",
+      "cțion"
+    ],
+    [
+      "fă",
+      "cută"
+    ],
+    [
+      "g",
+      "ie"
+    ],
+    [
+      "gra",
+      "de"
+    ],
+    [
+      "gri",
+      "j"
+    ],
+    [
+      "gro",
+      "za"
+    ],
+    [
+      "groza",
+      "vă"
+    ],
+    [
+      "h",
+      "en"
+    ],
+    [
+      "hi",
+      "s"
+    ],
+    [
+      "ho",
+      "u"
+    ],
+    [
+      "hou",
+      "se"
+    ],
+    [
+      "i",
+      "ma"
+    ],
+    [
+      "ie",
+      "și"
+    ],
+    [
+      "in",
+      "cer"
+    ],
+    [
+      "in",
+      "t"
+    ],
+    [
+      "inclu",
+      "de"
+    ],
+    [
+      "is",
+      "aj"
+    ],
+    [
+      "iul",
+      "ie"
+    ],
+    [
+      "j",
+      "ur"
+    ],
+    [
+      "jo",
+      "s"
+    ],
+    [
+      "k",
+      "y"
+    ],
+    [
+      "l",
+      "ing"
+    ],
+    [
+      "lat",
+      "a"
+    ],
+    [
+      "le",
+      "ază"
+    ],
+    [
+      "le",
+      "gu"
+    ],
+    [
+      "li",
+      "v"
+    ],
+    [
+      "li",
+      "ției"
+    ],
+    [
+      "lit",
+      "t"
+    ],
+    [
+      "litt",
+      "le"
+    ],
+    [
+      "lu",
+      "s"
+    ],
+    [
+      "lucru",
+      "ri"
+    ],
+    [
+      "ma",
+      "ll"
+    ],
+    [
+      "ma",
+      "ri"
+    ],
+    [
+      "ma",
+      "să"
+    ],
+    [
+      "mb",
+      "ună"
+    ],
+    [
+      "mb",
+      "ă"
+    ],
+    [
+      "me",
+      "i"
+    ],
+    [
+      "mer",
+      "g"
+    ],
+    [
+      "mere",
+      "u"
+    ],
+    [
+      "mi",
+      "că"
+    ],
+    [
+      "mi",
+      "i"
+    ],
+    [
+      "mi",
+      "li"
+    ],
+    [
+      "mig",
+      "dale"
+    ],
+    [
+      "min",
+      "ist"
+    ],
+    [
+      "mite",
+      "ți"
+    ],
+    [
+      "mă",
+      "n"
+    ],
+    [
+      "măn",
+      "ân"
+    ],
+    [
+      "măsu",
+      "ră"
+    ],
+    [
+      "ne",
+      "gre"
+    ],
+    [
+      "neces",
+      "ar"
+    ],
+    [
+      "nive",
+      "l"
+    ],
+    [
+      "no",
+      "t"
+    ],
+    [
+      "no",
+      "w"
+    ],
+    [
+      "o",
+      "g"
+    ],
+    [
+      "o",
+      "l"
+    ],
+    [
+      "o",
+      "ni"
+    ],
+    [
+      "o",
+      "pt"
+    ],
+    [
+      "o",
+      "uă"
+    ],
+    [
+      "oa",
+      "ie"
+    ],
+    [
+      "ofe",
+      "r"
+    ],
+    [
+      "organi",
+      "s"
+    ],
+    [
+      "ouă",
+      "le"
+    ],
+    [
+      "p",
+      "an"
+    ],
+    [
+      "p",
+      "lus"
+    ],
+    [
+      "p",
+      "tați"
+    ],
+    [
+      "p",
+      "tul"
+    ],
+    [
+      "paci",
+      "ent"
+    ],
+    [
+      "pe",
+      "ste"
+    ],
+    [
+      "per",
+      "at"
+    ],
+    [
+      "peri",
+      "oa"
+    ],
+    [
+      "perso",
+      "ane"
+    ],
+    [
+      "pi",
+      "ața"
+    ],
+    [
+      "pi",
+      "si"
+    ],
+    [
+      "pie",
+      "le"
+    ],
+    [
+      "plăti",
+      "m"
+    ],
+    [
+      "pre",
+      "ci"
+    ],
+    [
+      "pre",
+      "găti"
+    ],
+    [
+      "prefe",
+      "rin"
+    ],
+    [
+      "preț",
+      "uri"
+    ],
+    [
+      "pri",
+      "vi"
+    ],
+    [
+      "pro",
+      "ce"
+    ],
+    [
+      "progra",
+      "mul"
+    ],
+    [
+      "proie",
+      "cte"
+    ],
+    [
+      "pu",
+      "bli"
+    ],
+    [
+      "păt",
+      "rați"
+    ],
+    [
+      "q",
+      "u"
+    ],
+    [
+      "r",
+      "ân"
+    ],
+    [
+      "rați",
+      "a"
+    ],
+    [
+      "re",
+      "cen"
+    ],
+    [
+      "re",
+      "gul"
+    ],
+    [
+      "re",
+      "n"
+    ],
+    [
+      "re",
+      "par"
+    ],
+    [
+      "re",
+      "spe"
+    ],
+    [
+      "rea",
+      "scă"
+    ],
+    [
+      "reduce",
+      "re"
+    ],
+    [
+      "rețe",
+      "ta"
+    ],
+    [
+      "ri",
+      "lor"
+    ],
+    [
+      "ri",
+      "si"
+    ],
+    [
+      "ro",
+      "i"
+    ],
+    [
+      "ro",
+      "și"
+    ],
+    [
+      "ru",
+      "t"
+    ],
+    [
+      "ră",
+      "mas"
+    ],
+    [
+      "s",
+      "ca"
+    ],
+    [
+      "s",
+      "en"
+    ],
+    [
+      "s",
+      "f"
+    ],
+    [
+      "s",
+      "mall"
+    ],
+    [
+      "se",
+      "mințele"
+    ],
+    [
+      "se",
+      "z"
+    ],
+    [
+      "secre",
+      "t"
+    ],
+    [
+      "si",
+      "mi"
+    ],
+    [
+      "si",
+      "mp"
+    ],
+    [
+      "sim",
+      "ți"
+    ],
+    [
+      "so",
+      "ci"
+    ],
+    [
+      "so",
+      "l"
+    ],
+    [
+      "spați",
+      "u"
+    ],
+    [
+      "spe",
+      "ciali"
+    ],
+    [
+      "st",
+      "in"
+    ],
+    [
+      "st",
+      "ra"
+    ],
+    [
+      "sta",
+      "bili"
+    ],
+    [
+      "studen",
+      "ți"
+    ],
+    [
+      "su",
+      "ge"
+    ],
+    [
+      "sănăt",
+      "oase"
+    ],
+    [
+      "săr",
+      "bă"
+    ],
+    [
+      "t",
+      "al"
+    ],
+    [
+      "te",
+      "i"
+    ],
+    [
+      "te",
+      "x"
+    ],
+    [
+      "tehnici",
+      "eni"
+    ],
+    [
+      "tem",
+      "perat"
+    ],
+    [
+      "ter",
+      "men"
+    ],
+    [
+      "teri",
+      "or"
+    ],
+    [
+      "termin",
+      "at"
+    ],
+    [
+      "th",
+      "ing"
+    ],
+    [
+      "toar",
+      "nă"
+    ],
+    [
+      "tot",
+      "deauna"
+    ],
+    [
+      "tran",
+      "s"
+    ],
+    [
+      "tran",
+      "spor"
+    ],
+    [
+      "tre",
+      "ptat"
+    ],
+    [
+      "tă",
+      "ri"
+    ],
+    [
+      "tăți",
+      "le"
+    ],
+    [
+      "u",
+      "s"
+    ],
+    [
+      "u",
+      "tul"
+    ],
+    [
+      "v",
+      "al"
+    ],
+    [
+      "ve",
+      "chi"
+    ],
+    [
+      "ve",
+      "ste"
+    ],
+    [
+      "ven",
+      "ti"
+    ],
+    [
+      "versi",
+      "une"
+    ],
+    [
+      "vor",
+      "be"
+    ],
+    [
+      "vre",
+      "m"
+    ],
+    [
+      "wa",
+      "y"
+    ],
+    [
+      "we",
+      "re"
+    ],
+    [
+      "z",
+      "ați"
+    ],
+    [
+      "z",
+      "bu"
+    ],
+    [
+      "zahă",
+      "r"
+    ],
+    [
+      "ze",
+      "aua"
+    ],
+    [
+      "în",
+      "alte"
+    ],
+    [
+      "în",
+      "toar"
+    ],
+    [
+      "în",
+      "totdeauna"
+    ],
+    [
+      "în",
+      "țele"
+    ],
+    [
+      "înlocu",
+      "i"
+    ],
+    [
+      "între",
+      "a"
+    ],
+    [
+      "întâ",
+      "lni"
+    ],
+    [
+      "învă",
+      "ț"
+    ],
+    [
+      "ț",
+      "ară"
+    ],
+    [
+      "țion",
+      "at"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "2",
+      "4"
+    ],
+    [
+      "4",
+      "0"
+    ],
+    [
+      "4",
+      "5"
+    ],
+    [
+      "A",
+      "d"
+    ],
+    [
+      "A",
+      "ju"
+    ],
+    [
+      "A",
+      "n"
+    ],
+    [
+      "A",
+      "sta"
+    ],
+    [
+      "Ace",
+      "asta"
+    ],
+    [
+      "Aceste",
+      "a"
+    ],
+    [
+      "Ad",
+      "minist"
+    ],
+    [
+      "Administ",
+      "rația"
+    ],
+    [
+      "Aju",
+      "tăm"
+    ],
+    [
+      "Apar",
+      "tament"
+    ],
+    [
+      "Apartament",
+      "ul"
+    ],
+    [
+      "Apă",
+      "sați"
+    ],
+    [
+      "Ar",
+      "ti"
+    ],
+    [
+      "Aș",
+      "a"
+    ],
+    [
+      "Aște",
+      "ptați"
+    ],
+    [
+      "C",
+      "a"
+    ],
+    [
+      "C",
+      "hi"
+    ],
+    [
+      "Ce",
+      "l"
+    ],
+    [
+      "Chi",
+      "ar"
+    ],
+    [
+      "Co",
+      "mp"
+    ],
+    [
+      "Câ",
+      "te"
+    ],
+    [
+      "De",
+      "oarece"
+    ],
+    [
+      "Dună",
+      "rii"
+    ],
+    [
+      "E",
+      "chi"
+    ],
+    [
+      "E",
+      "x"
+    ],
+    [
+      "Eu",
+      "ro"
+    ],
+    [
+      "F",
+      "ă"
+    ],
+    [
+      "I",
+      "ată"
+    ],
+    [
+      "M",
+      "ul"
+    ],
+    [
+      "N",
+      "i"
+    ],
+    [
+      "P",
+      "ar"
+    ],
+    [
+      "P",
+      "oate"
+    ],
+    [
+      "P",
+      "or"
+    ],
+    [
+      "P",
+      "ri"
+    ],
+    [
+      "Produ",
+      "sul"
+    ],
+    [
+      "S",
+      "o"
+    ],
+    [
+      "Sun",
+      "teți"
+    ],
+    [
+      "T",
+      "ri"
+    ],
+    [
+      "The",
+      "re"
+    ],
+    [
+      "To",
+      "t"
+    ],
+    [
+      "Ul",
+      "terior"
+    ],
+    [
+      "Vre",
+      "m"
+    ],
+    [
+      "W",
+      "hen"
+    ],
+    [
+      "a",
+      "cu"
+    ],
+    [
+      "a",
+      "di"
+    ],
+    [
+      "a",
+      "ine"
+    ],
+    [
+      "a",
+      "mp"
+    ],
+    [
+      "ab",
+      "on"
+    ],
+    [
+      "ab",
+      "or"
+    ],
+    [
+      "ac",
+      "k"
+    ],
+    [
+      "ace",
+      "a"
+    ],
+    [
+      "ace",
+      "asta"
+    ],
+    [
+      "ace",
+      "ea"
+    ],
+    [
+      "ace",
+      "la"
+    ],
+    [
+      "aceste",
+      "a"
+    ],
+    [
+      "aceste",
+      "i"
+    ],
+    [
+      "achizi",
+      "ția"
+    ],
+    [
+      "achizi",
+      "ție"
+    ],
+    [
+      "actu",
+      "ali"
+    ],
+    [
+      "ade",
+      "sea"
+    ],
+    [
+      "adevă",
+      "rat"
+    ],
+    [
+      "adu",
+      "că"
+    ],
+    [
+      "aer",
+      "ul"
+    ],
+    [
+      "af",
+      "la"
+    ],
+    [
+      "afecți",
+      "uni"
+    ],
+    [
+      "ai",
+      "r"
+    ],
+    [
+      "aju",
+      "torul"
+    ],
+    [
+      "ajun",
+      "s"
+    ],
+    [
+      "al",
+      "b"
+    ],
+    [
+      "al",
+      "so"
+    ],
+    [
+      "alt",
+      "ceva"
+    ],
+    [
+      "aluat",
+      "ul"
+    ],
+    [
+      "aluat",
+      "ului"
+    ],
+    [
+      "am",
+      "b"
+    ],
+    [
+      "am",
+      "nă"
+    ],
+    [
+      "ami",
+      "do"
+    ],
+    [
+      "an",
+      "ie"
+    ],
+    [
+      "an",
+      "s"
+    ],
+    [
+      "an",
+      "tre"
+    ],
+    [
+      "an",
+      "unț"
+    ],
+    [
+      "an",
+      "ți"
+    ],
+    [
+      "ante",
+      "ri"
+    ],
+    [
+      "anti",
+      "o"
+    ],
+    [
+      "antio",
+      "xi"
+    ],
+    [
+      "antioxi",
+      "d"
+    ],
+    [
+      "ap",
+      "are"
+    ],
+    [
+      "ap",
+      "roa"
+    ],
+    [
+      "apli",
+      "ca"
+    ],
+    [
+      "aproa",
+      "pe"
+    ],
+    [
+      "ar",
+      "ul"
+    ],
+    [
+      "astă",
+      "zi"
+    ],
+    [
+      "au",
+      "de"
+    ],
+    [
+      "aur",
+      "ante"
+    ],
+    [
+      "avi",
+      "on"
+    ],
+    [
+      "ație",
+      "i"
+    ],
+    [
+      "b",
+      "at"
+    ],
+    [
+      "b",
+      "le"
+    ],
+    [
+      "b",
+      "ran"
+    ],
+    [
+      "ba",
+      "gaj"
+    ],
+    [
+      "ba",
+      "ie"
+    ],
+    [
+      "ba",
+      "z"
+    ],
+    [
+      "be",
+      "d"
+    ],
+    [
+      "be",
+      "zeaua"
+    ],
+    [
+      "bla",
+      "ck"
+    ],
+    [
+      "bran",
+      "ș"
+    ],
+    [
+      "branș",
+      "ați"
+    ],
+    [
+      "bu",
+      "t"
+    ],
+    [
+      "bu",
+      "to"
+    ],
+    [
+      "bur",
+      "se"
+    ],
+    [
+      "buto",
+      "nul"
+    ],
+    [
+      "bă",
+      "u"
+    ],
+    [
+      "c",
+      "mai"
+    ],
+    [
+      "c",
+      "ta"
+    ],
+    [
+      "c",
+      "tele"
+    ],
+    [
+      "c",
+      "tul"
+    ],
+    [
+      "ca",
+      "mp"
+    ],
+    [
+      "ca",
+      "na"
+    ],
+    [
+      "ca",
+      "se"
+    ],
+    [
+      "cad",
+      "rul"
+    ],
+    [
+      "cado",
+      "u"
+    ],
+    [
+      "came",
+      "ra"
+    ],
+    [
+      "cana",
+      "pe"
+    ],
+    [
+      "cani",
+      "cul"
+    ],
+    [
+      "caz",
+      "ul"
+    ],
+    [
+      "ce",
+      "as"
+    ],
+    [
+      "ce",
+      "re"
+    ],
+    [
+      "ce",
+      "rea"
+    ],
+    [
+      "cea",
+      "ini"
+    ],
+    [
+      "cerea",
+      "le"
+    ],
+    [
+      "che",
+      "d"
+    ],
+    [
+      "che",
+      "f"
+    ],
+    [
+      "chef",
+      "uri"
+    ],
+    [
+      "ci",
+      "cle"
+    ],
+    [
+      "ci",
+      "le"
+    ],
+    [
+      "ci",
+      "tit"
+    ],
+    [
+      "cine",
+      "va"
+    ],
+    [
+      "cio",
+      "col"
+    ],
+    [
+      "ciocol",
+      "ată"
+    ],
+    [
+      "clo",
+      "co"
+    ],
+    [
+      "co",
+      "mer"
+    ],
+    [
+      "co",
+      "ok"
+    ],
+    [
+      "co",
+      "pt"
+    ],
+    [
+      "co",
+      "st"
+    ],
+    [
+      "co",
+      "stă"
+    ],
+    [
+      "coman",
+      "da"
+    ],
+    [
+      "comb",
+      "ină"
+    ],
+    [
+      "comp",
+      "anie"
+    ],
+    [
+      "comple",
+      "t"
+    ],
+    [
+      "con",
+      "side"
+    ],
+    [
+      "con",
+      "st"
+    ],
+    [
+      "con",
+      "sul"
+    ],
+    [
+      "con",
+      "tex"
+    ],
+    [
+      "conec",
+      "tat"
+    ],
+    [
+      "conec",
+      "tați"
+    ],
+    [
+      "consu",
+      "m"
+    ],
+    [
+      "consu",
+      "mi"
+    ],
+    [
+      "cont",
+      "ro"
+    ],
+    [
+      "contin",
+      "ua"
+    ],
+    [
+      "ctu",
+      "area"
+    ],
+    [
+      "cu",
+      "prin"
+    ],
+    [
+      "cul",
+      "oarea"
+    ],
+    [
+      "cul",
+      "tura"
+    ],
+    [
+      "cum",
+      "pere"
+    ],
+    [
+      "cumpă",
+      "rare"
+    ],
+    [
+      "cumpă",
+      "răm"
+    ],
+    [
+      "cur",
+      "surile"
+    ],
+    [
+      "cur",
+      "ând"
+    ],
+    [
+      "cură",
+      "ț"
+    ],
+    [
+      "că",
+      "ri"
+    ],
+    [
+      "că",
+      "rți"
+    ],
+    [
+      "că",
+      "tre"
+    ],
+    [
+      "călă",
+      "tori"
+    ],
+    [
+      "d",
+      "ați"
+    ],
+    [
+      "d",
+      "ra"
+    ],
+    [
+      "d",
+      "rea"
+    ],
+    [
+      "da",
+      "j"
+    ],
+    [
+      "de",
+      "branșați"
+    ],
+    [
+      "de",
+      "clar"
+    ],
+    [
+      "de",
+      "i"
+    ],
+    [
+      "de",
+      "le"
+    ],
+    [
+      "de",
+      "loc"
+    ],
+    [
+      "de",
+      "o"
+    ],
+    [
+      "de",
+      "oarece"
+    ],
+    [
+      "de",
+      "stin"
+    ],
+    [
+      "dea",
+      "supra"
+    ],
+    [
+      "deschi",
+      "să"
+    ],
+    [
+      "detali",
+      "i"
+    ],
+    [
+      "di",
+      "a"
+    ],
+    [
+      "di",
+      "re"
+    ],
+    [
+      "din",
+      "ă"
+    ],
+    [
+      "dispo",
+      "ni"
+    ],
+    [
+      "disponi",
+      "bilă"
+    ],
+    [
+      "dist",
+      "anță"
+    ],
+    [
+      "do",
+      "cu"
+    ],
+    [
+      "do",
+      "meni"
+    ],
+    [
+      "do",
+      "ua"
+    ],
+    [
+      "dovlecei",
+      "i"
+    ],
+    [
+      "duce",
+      "ți"
+    ],
+    [
+      "dul",
+      "ap"
+    ],
+    [
+      "dure",
+      "ri"
+    ],
+    [
+      "e",
+      "gal"
+    ],
+    [
+      "e",
+      "ta"
+    ],
+    [
+      "e",
+      "veni"
+    ],
+    [
+      "e",
+      "y"
+    ],
+    [
+      "e",
+      "ști"
+    ],
+    [
+      "efe",
+      "ctuarea"
+    ],
+    [
+      "ele",
+      "v"
+    ],
+    [
+      "ele",
+      "vi"
+    ],
+    [
+      "electri",
+      "c"
+    ],
+    [
+      "eligi",
+      "bil"
+    ],
+    [
+      "en",
+      "ță"
+    ],
+    [
+      "ener",
+      "al"
+    ],
+    [
+      "ener",
+      "gi"
+    ],
+    [
+      "ex",
+      "pe"
+    ],
+    [
+      "ex",
+      "pi"
+    ],
+    [
+      "experi",
+      "ență"
+    ],
+    [
+      "expi",
+      "rat"
+    ],
+    [
+      "ey",
+      "es"
+    ],
+    [
+      "f",
+      "ură"
+    ],
+    [
+      "fa",
+      "pt"
+    ],
+    [
+      "fa",
+      "ță"
+    ],
+    [
+      "fami",
+      "lie"
+    ],
+    [
+      "fe",
+      "luri"
+    ],
+    [
+      "fe",
+      "te"
+    ],
+    [
+      "fi",
+      "cați"
+    ],
+    [
+      "fi",
+      "ind"
+    ],
+    [
+      "for",
+      "mat"
+    ],
+    [
+      "foto",
+      "lii"
+    ],
+    [
+      "fri",
+      "ș"
+    ],
+    [
+      "fruc",
+      "tele"
+    ],
+    [
+      "ful",
+      "gii"
+    ],
+    [
+      "fur",
+      "ni"
+    ],
+    [
+      "g",
+      "aia"
+    ],
+    [
+      "g",
+      "eni"
+    ],
+    [
+      "g",
+      "ini"
+    ],
+    [
+      "g",
+      "larea"
+    ],
+    [
+      "gal",
+      "ben"
+    ],
+    [
+      "garan",
+      "ția"
+    ],
+    [
+      "ge",
+      "m"
+    ],
+    [
+      "gr",
+      "ală"
+    ],
+    [
+      "gras",
+      "s"
+    ],
+    [
+      "gratui",
+      "t"
+    ],
+    [
+      "gre",
+      "at"
+    ],
+    [
+      "grij",
+      "i"
+    ],
+    [
+      "gru",
+      "p"
+    ],
+    [
+      "gră",
+      "tar"
+    ],
+    [
+      "gu",
+      "st"
+    ],
+    [
+      "gân",
+      "de"
+    ],
+    [
+      "gândi",
+      "m"
+    ],
+    [
+      "gă",
+      "te"
+    ],
+    [
+      "h",
+      "aine"
+    ],
+    [
+      "he",
+      "re"
+    ],
+    [
+      "i",
+      "lor"
+    ],
+    [
+      "iar",
+      "na"
+    ],
+    [
+      "ide",
+      "ea"
+    ],
+    [
+      "ie",
+      "ri"
+    ],
+    [
+      "ie",
+      "ști"
+    ],
+    [
+      "ie",
+      "ți"
+    ],
+    [
+      "ieft",
+      "in"
+    ],
+    [
+      "importan",
+      "te"
+    ],
+    [
+      "in",
+      "de"
+    ],
+    [
+      "in",
+      "s"
+    ],
+    [
+      "in",
+      "stru"
+    ],
+    [
+      "in",
+      "to"
+    ],
+    [
+      "in",
+      "tra"
+    ],
+    [
+      "in",
+      "ță"
+    ],
+    [
+      "individu",
+      "ale"
+    ],
+    [
+      "ine",
+      "le"
+    ],
+    [
+      "inte",
+      "grală"
+    ],
+    [
+      "isaj",
+      "ele"
+    ],
+    [
+      "it",
+      "ali"
+    ],
+    [
+      "jo",
+      "i"
+    ],
+    [
+      "kilogra",
+      "m"
+    ],
+    [
+      "kilogra",
+      "me"
+    ],
+    [
+      "l",
+      "una"
+    ],
+    [
+      "l",
+      "ună"
+    ],
+    [
+      "la",
+      "n"
+    ],
+    [
+      "la",
+      "ugh"
+    ],
+    [
+      "lat",
+      "or"
+    ],
+    [
+      "le",
+      "i"
+    ],
+    [
+      "li",
+      "a"
+    ],
+    [
+      "lici",
+      "ta"
+    ],
+    [
+      "lin",
+      "dă"
+    ],
+    [
+      "lip",
+      "se"
+    ],
+    [
+      "liv",
+      "rare"
+    ],
+    [
+      "lo",
+      "cal"
+    ],
+    [
+      "locu",
+      "ri"
+    ],
+    [
+      "lu",
+      "me"
+    ],
+    [
+      "lu",
+      "min"
+    ],
+    [
+      "lucră",
+      "toare"
+    ],
+    [
+      "lun",
+      "gul"
+    ],
+    [
+      "lă",
+      "sat"
+    ],
+    [
+      "m",
+      "ie"
+    ],
+    [
+      "m",
+      "y"
+    ],
+    [
+      "m",
+      "ând"
+    ],
+    [
+      "ma",
+      "sa"
+    ],
+    [
+      "magazin",
+      "ului"
+    ],
+    [
+      "maș",
+      "ina"
+    ],
+    [
+      "mbună",
+      "tăți"
+    ],
+    [
+      "me",
+      "s"
+    ],
+    [
+      "medi",
+      "at"
+    ],
+    [
+      "medi",
+      "c"
+    ],
+    [
+      "medi",
+      "u"
+    ],
+    [
+      "merge",
+      "m"
+    ],
+    [
+      "mic",
+      "ro"
+    ],
+    [
+      "min",
+      "g"
+    ],
+    [
+      "min",
+      "un"
+    ],
+    [
+      "minun",
+      "at"
+    ],
+    [
+      "mo",
+      "ni"
+    ],
+    [
+      "modifi",
+      "ca"
+    ],
+    [
+      "mu",
+      "j"
+    ],
+    [
+      "mu",
+      "ze"
+    ],
+    [
+      "mură",
+      "turi"
+    ],
+    [
+      "mân",
+      "a"
+    ],
+    [
+      "mân",
+      "t"
+    ],
+    [
+      "mă",
+      "m"
+    ],
+    [
+      "mănân",
+      "ci"
+    ],
+    [
+      "nat",
+      "ur"
+    ],
+    [
+      "nat",
+      "ura"
+    ],
+    [
+      "natura",
+      "le"
+    ],
+    [
+      "nați",
+      "on"
+    ],
+    [
+      "ne",
+      "gru"
+    ],
+    [
+      "ne",
+      "i"
+    ],
+    [
+      "ne",
+      "r"
+    ],
+    [
+      "ni",
+      "fi"
+    ],
+    [
+      "nici",
+      "o"
+    ],
+    [
+      "nutri",
+      "enți"
+    ],
+    [
+      "o",
+      "ane"
+    ],
+    [
+      "o",
+      "ferim"
+    ],
+    [
+      "o",
+      "zi"
+    ],
+    [
+      "oa",
+      "că"
+    ],
+    [
+      "oa",
+      "la"
+    ],
+    [
+      "ob",
+      "ie"
+    ],
+    [
+      "ob",
+      "țin"
+    ],
+    [
+      "og",
+      "lindă"
+    ],
+    [
+      "one",
+      "ază"
+    ],
+    [
+      "op",
+      "ți"
+    ],
+    [
+      "ori",
+      "gin"
+    ],
+    [
+      "p",
+      "ache"
+    ],
+    [
+      "p",
+      "ier"
+    ],
+    [
+      "p",
+      "s"
+    ],
+    [
+      "p",
+      "tate"
+    ],
+    [
+      "p",
+      "te"
+    ],
+    [
+      "p",
+      "âine"
+    ],
+    [
+      "par",
+      "cursul"
+    ],
+    [
+      "parti",
+      "cip"
+    ],
+    [
+      "per",
+      "mi"
+    ],
+    [
+      "perioa",
+      "dă"
+    ],
+    [
+      "person",
+      "al"
+    ],
+    [
+      "pla",
+      "j"
+    ],
+    [
+      "pla",
+      "stic"
+    ],
+    [
+      "pla",
+      "y"
+    ],
+    [
+      "por",
+      "ni"
+    ],
+    [
+      "potrivi",
+      "tă"
+    ],
+    [
+      "pra",
+      "ful"
+    ],
+    [
+      "pre",
+      "mie"
+    ],
+    [
+      "prepar",
+      "are"
+    ],
+    [
+      "preț",
+      "ul"
+    ],
+    [
+      "pri",
+      "mar"
+    ],
+    [
+      "pri",
+      "mul"
+    ],
+    [
+      "priete",
+      "ni"
+    ],
+    [
+      "primi",
+      "t"
+    ],
+    [
+      "pro",
+      "prie"
+    ],
+    [
+      "pro",
+      "vine"
+    ],
+    [
+      "prob",
+      "abil"
+    ],
+    [
+      "proces",
+      "ului"
+    ],
+    [
+      "provo",
+      "ca"
+    ],
+    [
+      "prăj",
+      "it"
+    ],
+    [
+      "prăji",
+      "ți"
+    ],
+    [
+      "pu",
+      "r"
+    ],
+    [
+      "pu",
+      "ri"
+    ],
+    [
+      "r",
+      "oase"
+    ],
+    [
+      "r",
+      "un"
+    ],
+    [
+      "r",
+      "zi"
+    ],
+    [
+      "ra",
+      "rea"
+    ],
+    [
+      "rapi",
+      "d"
+    ],
+    [
+      "rapi",
+      "dă"
+    ],
+    [
+      "re",
+      "ci"
+    ],
+    [
+      "re",
+      "gi"
+    ],
+    [
+      "re",
+      "glarea"
+    ],
+    [
+      "re",
+      "nt"
+    ],
+    [
+      "re",
+      "sur"
+    ],
+    [
+      "rea",
+      "ched"
+    ],
+    [
+      "rest",
+      "aurante"
+    ],
+    [
+      "resur",
+      "se"
+    ],
+    [
+      "rez",
+      "ol"
+    ],
+    [
+      "rezer",
+      "v"
+    ],
+    [
+      "ri",
+      "t"
+    ],
+    [
+      "ră",
+      "ci"
+    ],
+    [
+      "ră",
+      "s"
+    ],
+    [
+      "ră",
+      "spun"
+    ],
+    [
+      "răm",
+      "âne"
+    ],
+    [
+      "s",
+      "ale"
+    ],
+    [
+      "s",
+      "ky"
+    ],
+    [
+      "s",
+      "oare"
+    ],
+    [
+      "s",
+      "po"
+    ],
+    [
+      "sa",
+      "la"
+    ],
+    [
+      "saram",
+      "ură"
+    ],
+    [
+      "sat",
+      "is"
+    ],
+    [
+      "scri",
+      "s"
+    ],
+    [
+      "scă",
+      "r"
+    ],
+    [
+      "se",
+      "ală"
+    ],
+    [
+      "se",
+      "amnă"
+    ],
+    [
+      "se",
+      "ara"
+    ],
+    [
+      "se",
+      "ri"
+    ],
+    [
+      "se",
+      "rie"
+    ],
+    [
+      "sem",
+      "nat"
+    ],
+    [
+      "servici",
+      "u"
+    ],
+    [
+      "sez",
+      "on"
+    ],
+    [
+      "si",
+      "tu"
+    ],
+    [
+      "si",
+      "une"
+    ],
+    [
+      "sigur",
+      "anță"
+    ],
+    [
+      "sing",
+      "ur"
+    ],
+    [
+      "siste",
+      "n"
+    ],
+    [
+      "solu",
+      "ție"
+    ],
+    [
+      "son",
+      "daj"
+    ],
+    [
+      "sp",
+      "atul"
+    ],
+    [
+      "speci",
+      "al"
+    ],
+    [
+      "spre",
+      "zece"
+    ],
+    [
+      "st",
+      "ați"
+    ],
+    [
+      "stu",
+      "roi"
+    ],
+    [
+      "stă",
+      "m"
+    ],
+    [
+      "su",
+      "cul"
+    ],
+    [
+      "su",
+      "por"
+    ],
+    [
+      "sun",
+      "tem"
+    ],
+    [
+      "sun",
+      "teți"
+    ],
+    [
+      "supliment",
+      "are"
+    ],
+    [
+      "sus",
+      "țin"
+    ],
+    [
+      "săptămân",
+      "a"
+    ],
+    [
+      "sărbă",
+      "to"
+    ],
+    [
+      "t",
+      "oale"
+    ],
+    [
+      "t",
+      "ră"
+    ]
+  ]
+}

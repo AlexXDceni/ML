@@ -1,14 +1,11 @@
-#include "tokenizer.hpp"
-#include <cassert>
-#include <filesystem>
 #include <iostream>
 #include <string>
-#include <vector>
 using namespace std;
 
+#include "../arhitecture/tokenizer.hpp"
 
-#define CORPUS_FILE "../.data/corpus.txt"
-#define CORPUS_DIR "../.data/"
+#define CORPUS_FILE "../../.data/corpus.txt"
+#define CORPUS_DIR "../../.data/"
 
 #define NUM_MERGES 2000
 
@@ -29,16 +26,19 @@ int main() {
     // Tokenizer::save("vocab", merges, vocab);
 
 
-
     //* Load Vocab from file
-    auto [merges, vocab] = Tokenizer::load("vocab");
+    // auto [merges, vocab] = Tokenizer::load("vocab");
 
 
 
     //* Encode a text file to IDs
     // auto ids = Tokenizer::encode_file("input.txt", merges, vocab);
 
+    //* Save the tokenizer to a JSON file
+    // Tokenizer::save_json("tokenizer.json", merges, vocab);
 
+    //* Load the tokenizer from a JSON file
+    auto [merges, vocab] = Tokenizer::load_json("tokenizer.json");   
 
     //* Encode a string to IDs
     std::string text = "This is a test string.";
@@ -56,5 +56,7 @@ int main() {
     for (int id : ids) {
         cout << id << " ";
     }
+
+
     return 0;
 }

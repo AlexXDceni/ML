@@ -12,13 +12,18 @@
 #include <vector>
 #include <filesystem>
 
+#include "../../external/json.hpp"
+
 class Tokenizer {
 public:
     using Pair = std::pair<std::string, std::string>;
     using Merges = std::vector<Pair>;
     using Vocab = std::unordered_map<std::string, int>;
+    
+    static constexpr const char* SOS_TOKEN = "<SOS>";
+    static constexpr const char* EOS_TOKEN = "<EOS>"; 
+    static constexpr const char* UNK_TOKEN = "<UNK>";  
 
-    static constexpr const char* UNK_TOKEN = "<UNK>";
 
     // 1. Pre-tokenizare: separa cuvinte, punctuatie si spatii/newline
     static inline std::vector<std::string> pre_tokenize(const std::string& text);
@@ -68,6 +73,10 @@ public:
     static inline std::string decode(
         const std::vector<int>& ids,
         const Vocab& vocab);
+    
+    static inline std::string decode(
+        const std::vector<std::vector<double>>& matrix,
+        const Vocab& vocab);
 
     static inline void save(
         const std::string& path,
@@ -77,17 +86,26 @@ public:
     static inline std::pair<Merges, Vocab> load(
         const std::string& path);
 
+    static inline void save_json(
+        const std::string& file_path,
+        const Merges& merges,
+        const Vocab& vocab);
+
+    static inline std::pair<Merges, Vocab> load_json(
+        const std::string& file_path);
+
     static inline Merges learn_bpe_from_directory(
         const std::string& root_dir,
         int num_merges = 100,
         Vocab* out_vocab = nullptr);
+    
+    static inline std::string clean_utf8(const std::string& s);
 
 private:
     static inline std::string normalize_text(const std::string& text);
     static inline std::string escape_token(const std::string& s);
     static inline std::string unescape_token(const std::string& s);
-    static constexpr const char* SOS_TOKEN = "<SOS>";
-    static constexpr const char* EOS_TOKEN = "<EOS>";   
+    using Json = nlohmann::json;
 };
 
 // --- Escapare pentru salvare sigura in fisiere text ---
@@ -128,14 +146,15 @@ inline std::string Tokenizer::unescape_token(const std::string& s) {
 // --- Pre-tokenizare ---
 
 inline std::string Tokenizer::normalize_text(const std::string& text) {
+    std::string utf8_safe = clean_utf8(text);
     std::string out;
-    out.reserve(text.size());
+    out.reserve(utf8_safe.size());
 
-    const size_t n = text.size();
+    const size_t n = utf8_safe.size();
     size_t i = 0;
 
     while (i < n) {
-        unsigned char b0 = static_cast<unsigned char>(text[i]);
+        unsigned char b0 = static_cast<unsigned char>(utf8_safe[i]);
 
         // 1. ASCII simplu (1 octet)
         if (b0 < 0x80) {
@@ -146,7 +165,7 @@ inline std::string Tokenizer::normalize_text(const std::string& text) {
 
         // 2. Secventa UTF-8 pe 2 octeti (diacriticele romanesti sunt aici)
         if ((b0 & 0xE0) == 0xC0 && i + 1 < n) {
-            unsigned char b1 = static_cast<unsigned char>(text[i + 1]);
+            unsigned char b1 = static_cast<unsigned char>(utf8_safe[i + 1]);
             if ((b1 & 0xC0) == 0x80) {
                 // Normalizare sedila -> virgula:
                 // Ş (U+015E: C5 9E) -> Ș (U+0218: C8 98)
@@ -172,10 +191,10 @@ inline std::string Tokenizer::normalize_text(const std::string& text) {
 
         // 3. Secventa UTF-8 pe 3 octeti
         if ((b0 & 0xF0) == 0xE0 && i + 2 < n) {
-            unsigned char b1 = static_cast<unsigned char>(text[i + 1]);
-            unsigned char b2 = static_cast<unsigned char>(text[i + 2]);
+            unsigned char b1 = static_cast<unsigned char>(utf8_safe[i + 1]);
+            unsigned char b2 = static_cast<unsigned char>(utf8_safe[i + 2]);
             if ((b1 & 0xC0) == 0x80 && (b2 & 0xC0) == 0x80) {
-                // Ignoram U+FFFD (EF BF BD - replacement char )
+                // Ignoram U+FFFD (EF BF BD - replacement char)
                 if (!(b0 == 0xEF && b1 == 0xBF && b2 == 0xBD)) {
                     out.push_back(static_cast<char>(b0));
                     out.push_back(static_cast<char>(b1));
@@ -186,11 +205,11 @@ inline std::string Tokenizer::normalize_text(const std::string& text) {
             }
         }
 
-        // 4. Secventa UTF-8 pe 4 octeti (ex. emoji)
+        // 4. Secventa UTF-8 pe 4 octeti
         if ((b0 & 0xF8) == 0xF0 && i + 3 < n) {
-            unsigned char b1 = static_cast<unsigned char>(text[i + 1]);
-            unsigned char b2 = static_cast<unsigned char>(text[i + 2]);
-            unsigned char b3 = static_cast<unsigned char>(text[i + 3]);
+            unsigned char b1 = static_cast<unsigned char>(utf8_safe[i + 1]);
+            unsigned char b2 = static_cast<unsigned char>(utf8_safe[i + 2]);
+            unsigned char b3 = static_cast<unsigned char>(utf8_safe[i + 3]);
             if ((b1 & 0xC0) == 0x80 && (b2 & 0xC0) == 0x80 && (b3 & 0xC0) == 0x80) {
                 out.push_back(static_cast<char>(b0));
                 out.push_back(static_cast<char>(b1));
@@ -201,7 +220,6 @@ inline std::string Tokenizer::normalize_text(const std::string& text) {
             }
         }
 
-        // Octet UTF-8 invalid / orfan -> il sarim
         ++i;
     }
 
@@ -234,6 +252,57 @@ inline std::vector<std::string> Tokenizer::pre_tokenize(const std::string& text)
     flush_word();
 
     return pieces;
+}
+
+inline std::string Tokenizer::clean_utf8(const std::string& s) {
+    std::string out;
+    out.reserve(s.size());
+
+    size_t i = 0;
+    const size_t n = s.size();
+    while (i < n) {
+        unsigned char c0 = static_cast<unsigned char>(s[i]);
+        if (c0 < 0x80) {
+            out.push_back(static_cast<char>(c0));
+            ++i;
+        } else if ((c0 & 0xE0) == 0xC0 && i + 1 < n) {
+            unsigned char c1 = static_cast<unsigned char>(s[i + 1]);
+            if ((c1 & 0xC0) == 0x80) {
+                out.push_back(static_cast<char>(c0));
+                out.push_back(static_cast<char>(c1));
+                i += 2;
+            } else {
+                ++i;
+            }
+        } else if ((c0 & 0xF0) == 0xE0 && i + 2 < n) {
+            unsigned char c1 = static_cast<unsigned char>(s[i + 1]);
+            unsigned char c2 = static_cast<unsigned char>(s[i + 2]);
+            if ((c1 & 0xC0) == 0x80 && (c2 & 0xC0) == 0x80) {
+                out.push_back(static_cast<char>(c0));
+                out.push_back(static_cast<char>(c1));
+                out.push_back(static_cast<char>(c2));
+                i += 3;
+            } else {
+                ++i;
+            }
+        } else if ((c0 & 0xF8) == 0xF0 && i + 3 < n) {
+            unsigned char c1 = static_cast<unsigned char>(s[i + 1]);
+            unsigned char c2 = static_cast<unsigned char>(s[i + 2]);
+            unsigned char c3 = static_cast<unsigned char>(s[i + 3]);
+            if ((c1 & 0xC0) == 0x80 && (c2 & 0xC0) == 0x80 && (c3 & 0xC0) == 0x80) {
+                out.push_back(static_cast<char>(c0));
+                out.push_back(static_cast<char>(c1));
+                out.push_back(static_cast<char>(c2));
+                out.push_back(static_cast<char>(c3));
+                i += 4;
+            } else {
+                ++i;
+            }
+        } else {
+            ++i;
+        }
+    }
+    return out;
 }
 
 // --- Algoritmul BPE ---
@@ -585,6 +654,26 @@ inline std::string Tokenizer::decode(
 
     return result;
 }
+
+inline std::string Tokenizer::decode(
+    const std::vector<std::vector<double>>& matrix,
+    const Vocab& vocab) {
+
+    std::vector<int> ids;
+    ids.reserve(matrix.size());
+
+    for (const auto& row : matrix) {
+        if (row.empty()) continue;
+        auto best_it = std::max_element(row.begin(), row.end());
+        int best_id = static_cast<int>(std::distance(row.begin(), best_it));
+        ids.push_back(best_id);
+    }
+
+    return decode(ids, vocab);
+}
+
+// --- Save and Load ---
+
 inline void Tokenizer::save(
     const std::string& path,
     const Merges& merges,
@@ -656,6 +745,84 @@ inline std::pair<Tokenizer::Merges, Tokenizer::Vocab> Tokenizer::load(
 
     return {merges, vocab};
 }
+
+inline void Tokenizer::save_json(
+    const std::string& file_path,
+    const Merges& merges,
+    const Vocab& vocab) {
+
+    namespace fs = std::filesystem;
+    fs::path out_path(file_path);
+    if (out_path.has_parent_path()) {
+        fs::create_directories(out_path.parent_path());
+    }
+
+    std::vector<std::pair<int, std::string>> sorted_vocab;
+    sorted_vocab.reserve(vocab.size());
+    for (const auto& [token, id] : vocab) {
+        sorted_vocab.emplace_back(id, token);
+    }
+    std::sort(sorted_vocab.begin(), sorted_vocab.end(),
+              [](const auto& a, const auto& b) { return a.first < b.first; });
+
+    nlohmann::ordered_json j;
+    j["special_tokens"] = {
+        {"unk", UNK_TOKEN},
+        {"sos", SOS_TOKEN},
+        {"eos", EOS_TOKEN}
+    };
+
+    nlohmann::ordered_json j_vocab = nlohmann::ordered_json::object();
+    for (const auto& [id, token] : sorted_vocab) {
+        j_vocab[clean_utf8(token)] = id;
+    }
+    j["vocab"] = std::move(j_vocab);
+
+    j["merges"] = Json::array();
+    for (const auto& [first, second] : merges) {
+        j["merges"].push_back({clean_utf8(first), clean_utf8(second)});
+    }
+
+    std::ofstream out(out_path, std::ios::binary);
+    if (!out.is_open()) {
+        throw std::runtime_error("Nu am putut crea fisierul: " + out_path.string());
+    }
+
+    out << j.dump(2) << "\n";
+}
+
+inline std::pair<Tokenizer::Merges, Tokenizer::Vocab> Tokenizer::load_json(
+    const std::string& file_path) {
+
+    std::ifstream in(file_path, std::ios::binary);
+    if (!in.is_open()) {
+        throw std::runtime_error("Nu am putut deschide fisierul: " + file_path);
+    }
+
+    Json j;
+    in >> j;
+
+    Vocab vocab;
+    if (j.contains("vocab") && j["vocab"].is_object()) {
+        vocab.reserve(j["vocab"].size());
+        for (const auto& [token, id_val] : j["vocab"].items()) {
+            vocab[token] = id_val.get<int>();
+        }
+    }
+
+    Merges merges;
+    if (j.contains("merges") && j["merges"].is_array()) {
+        merges.reserve(j["merges"].size());
+        for (const auto& item : j["merges"]) {
+            if (item.is_array() && item.size() == 2) {
+                merges.emplace_back(item[0].get<std::string>(), item[1].get<std::string>());
+            }
+        }
+    }
+
+    return {merges, vocab};
+}
+
 
 inline Tokenizer::Merges Tokenizer::learn_bpe_from_directory(
     const std::string& root_dir,
@@ -764,5 +931,7 @@ inline Tokenizer::Merges Tokenizer::learn_bpe_from_directory(
 
     return merges;
 }
+
+
 
 
