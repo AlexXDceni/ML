@@ -45,8 +45,8 @@
 .vscode/*
 checkpoint*/**/*.json
 build/*
-src/include/trial/.data
-src/include/trial/gui
+src/include/trial
+src/include/.data
 imgui.ini
 ideas.txt
 models/*
